@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "course_notes/super-resolution-microscopy.md",
+                "file": "academic_writing/journal-format.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "super-resolution-microscopy"
+              "title": "journal-format"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "course_notes/super-resolution-microscopy.md",
+                "file": "academic_writing/journal-format.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,11 +210,12 @@
   },
   "active": "e91da7f725e39246",
   "lastOpenFiles": [
+    "course_notes/super-resolution-microscopy.md",
+    "academic_writing/journal-format.md",
     "course_notes/mechanobiology.md",
     "course_notes/computational-cognitive-neuroscience.md",
     "course_notes/applied-electricity.md",
     "academic_writing/academic-writing-w1.md",
-    "course_notes/super-resolution-microscopy.md",
     "course_notes",
     "academic_writing/academic-writing-w2.md",
     "academic_writing/academic-writing-w4.md",
@@ -243,7 +244,6 @@
     "md705/README-md705.md",
     "Names and meanings.md",
     "daily/2026-12-03.md",
-    "daily/2026-12-02.md",
     "file:E:/Zotero/storage/UXP9GKLG/Brixi et al. - 2026 - Genome modelling and design across all domains of life with Evo 2.pdf",
     "file:D:/Zotero/storage/X7GYKZLH/Area-Gomez et al. - 2019 - Mitochondria, OxPhos, and neurodegeneration cells are not just running out of gas.pdf",
     "img/@koivumaki2009-1782619996686.webp",
