@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "eb1a3d09d9f0b2dc",
+        "id": "62d2c3a28a8777b0",
         "type": "tabs",
         "children": [
           {
-            "id": "803e0d622641e20d",
+            "id": "e91da7f725e39246",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.md",
+                "file": "course_notes/super-resolution-microscopy.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "super-resolution-microscopy"
             }
           }
         ]
@@ -154,7 +154,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "index.md",
+                "file": "course_notes/super-resolution-microscopy.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,7 +188,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
@@ -208,11 +208,21 @@
       "zotlit:Open Zotero library": false
     }
   },
-  "active": "f20c4dff5e7cf8bb",
+  "active": "e91da7f725e39246",
   "lastOpenFiles": [
-    "img",
+    "course_notes/mechanobiology.md",
+    "course_notes/computational-cognitive-neuroscience.md",
+    "course_notes/applied-electricity.md",
+    "academic_writing/academic-writing-w1.md",
+    "course_notes/super-resolution-microscopy.md",
+    "course_notes",
+    "academic_writing/academic-writing-w2.md",
+    "academic_writing/academic-writing-w4.md",
+    "academic_writing/academic-writing-w3.md",
     "index.md",
+    "academic_writing",
     "Untitled.md",
+    "img",
     "_templates/Untitled.md",
     "_templates/新增 文字文件.txt",
     "_templates/新增資料夾",
@@ -234,18 +244,8 @@
     "Names and meanings.md",
     "daily/2026-12-03.md",
     "daily/2026-12-02.md",
-    "daily/2026-12-01.md",
     "file:E:/Zotero/storage/UXP9GKLG/Brixi et al. - 2026 - Genome modelling and design across all domains of life with Evo 2.pdf",
-    "daily/2020-03-09.md",
-    "daily/2021-04-27.md",
-    "daily/2026-11-24.md",
-    "research-notes/@cortassa2012.md",
-    "projects/DOX model.md",
-    "projects/Mitochondrial Calcium Buffering.md",
     "file:D:/Zotero/storage/X7GYKZLH/Area-Gomez et al. - 2019 - Mitochondria, OxPhos, and neurodegeneration cells are not just running out of gas.pdf",
-    "md705",
-    "code",
-    "TaskNotes/Views/calendar-default.base",
     "img/@koivumaki2009-1782619996686.webp",
     "img/@koivumaki2009-1782619953930.webp",
     "img/@koivumaki2009-1782619908099.webp",
