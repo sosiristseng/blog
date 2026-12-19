@@ -1,0 +1,7 @@
+{
+  "deleteOption": "system-trash",
+  "logsModal": true,
+  "excludedFolders": "pdf",
+  "ribbonIcon": false,
+  "excludeSubfolders": true
+}

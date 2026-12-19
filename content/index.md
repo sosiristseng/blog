@@ -1,7 +1,9 @@
 ---
-title: Welcome to Quartz 5
+title: My Digital Garden
+Created: 2026-12-19, 15:27:23
+Modified: 2026-12-19, 15:44:32
 ---
 
-Quartz is a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites. Thousands of students, developers, and teachers publish personal notes, wikis, and [digital gardens](https://jzhao.xyz/posts/networked-thought) to the web.
+# My Digital Garden
 
-See the [official documentation](https://quartz.jzhao.xyz/) for more details.
+My public-facing digital garden for information I collected.
