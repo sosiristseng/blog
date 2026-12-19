@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "course_notes/academic-writing-w1.md",
+                "file": "course_notes/journal-format.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "academic-writing-w1"
+              "title": "journal-format"
             }
           }
         ]
@@ -205,16 +205,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "f20c4dff5e7cf8bb",
+  "active": "e91da7f725e39246",
   "lastOpenFiles": [
     "course_notes/index.md",
+    "course_notes/academic-writing-w1.md",
     "academic_writing/index.md",
     "course_notes/journal-format.md",
     "course_notes/super-resolution-microscopy.md",
     "course_notes/mechanobiology.md",
     "course_notes/computational-cognitive-neuroscience.md",
     "course_notes/applied-electricity.md",
-    "course_notes/academic-writing-w1.md",
     "course_notes",
     "course_notes/academic-writing-w2.md",
     "course_notes/academic-writing-w4.md",
