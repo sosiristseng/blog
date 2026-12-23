@@ -2,7 +2,8 @@
 tags:
   - school
 Created: 2026-12-19, 16:00:55
-Modified: 2026-12-19, 16:01:55
+Modified: 2026-12-23, 12:30:21
+title: Computational Cognitive Neuroscience
 ---
 
 # Computational Cognitive Neuroscience

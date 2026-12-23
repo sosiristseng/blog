@@ -3,7 +3,8 @@ tags:
   - research
   - school
 Created: 2026-12-19, 16:03:21
-Modified: 2026-12-19, 16:03:37
+Modified: 2026-12-23, 12:29:54
+title: Journal format
 ---
 
 # Journal format

@@ -56,7 +56,7 @@
     "yaml-title": {
       "enabled": true,
       "title-key": "title",
-      "mode": "first-h1-or-filename-if-h1-missing"
+      "mode": "first-h1"
     },
     "yaml-title-alias": {
       "enabled": false,
@@ -620,7 +620,7 @@
     },
     "header-increment": {
       "enabled": true,
-      "start-at-h2": true
+      "start-at-h2": false
     },
     "headings-start-line": {
       "enabled": true

@@ -2,7 +2,8 @@
 tags:
   - school
 Created: 2026-12-19, 16:00:55
-Modified: 2026-12-19, 16:02:05
+Modified: 2026-12-23, 12:29:37
+title: Intro to mechanobiology
 ---
 
 # Intro to mechanobiology
@@ -114,28 +115,28 @@ Cell structures, cell cycle and replication, central dogma and information flow,
 - influenced by physical forces (pressure, shear stress)
 - Spatial heterogeneity of ECM composition (stiffness) and cell arrangement (clustering and orientation)
 
-# Mechanotransduction
+## Mechanotransduction
 
-## Information flow
+### Information flow
 
 external stimulation -> outside-in -> processing -> inside-out -> cellular response (behavior)
 
-## Biological signal processing in a cell as a black box ?
+### Biological signal processing in a cell as a black box ?
 
 - Phenotype-dependence: same ligand + different context (cell type, receptor) = different response
 
-## Inside-out signaling
+### Inside-out signaling
 
 - Altered protein function (activation/ deactivation): ms to secs
 - Altered gene expression (protein synthesis): hours to days
   - Central dogma: DNA -> mRNA -> protein (nowadays with a lot of regulations)
   - Gene expression level $\approx$ mRNA content $\approx$ protein activity (e.g. RNAseq)
 
-## Outside-in signaling
+### Outside-in signaling
 
 - Extracellular signal -> *transmembrane* receptor -> intracellular relays, amplifiers, modulators…
 
-### Receptors
+#### Receptors
 
 - Ion-channel-coupled:
   - NMDA receptor: opens Ca channel when binds to glutamate
@@ -143,21 +144,21 @@ external stimulation -> outside-in -> processing -> inside-out -> cellular respo
 - G-protein-coupled: a lot of targets
 - Enzyme-linked: e.g. EGFRs, JAK-STAT
 
-### Relays and amplifiers
+#### Relays and amplifiers
 
 - second messengers (Ca, IP3, DAG, cAMP, …), kinase cascades
 - A complex network of signal transduction pathways => bioinformatics
 
-### Molecular switches
+#### Molecular switches
 
 - phosphorylation by kinase / dephosphorylation by phosphatase
 - GTP-binding: GDP->GTP by replacement. GTP -> GDP by phosphatase activity
   - GEF: GTP exchange factor
   - GAP: GTPase-activating protein
 
-### Signal transduction pathways (simplified)
+#### Signal transduction pathways (simplified)
 
-### GTP-linked receptors
+#### GTP-linked receptors
 
 - Ligand binds to receptor, then the LR-complex binds to G protein
 
@@ -169,7 +170,7 @@ external stimulation -> outside-in -> processing -> inside-out -> cellular respo
 
 - In Gq protein, the beta-gamma subunits activates PCL-beta, cleaving a special phospholipid (PIP2) to IP3 and DAG, which in turn activate Ca release from ER and activate PKC for the cascade.
 
-### Mechanoreceptor and transduction
+#### Mechanoreceptor and transduction
 
 - Stretch-activated ion channels
 - Integrins
@@ -182,24 +183,24 @@ external stimulation -> outside-in -> processing -> inside-out -> cellular respo
   - Force could change gene expression directly!
   - Osmotic loading of chondrocytes: changes in osmolarity => altered chromatin structure
 
-# Solid Mechanics Primer
+## Solid Mechanics Primer
 
 A crawling cell uses pseudopod and forward attachment point to move forward.
 
-## Rigid body approach
+### Rigid body approach
 
 - Sum of moment = 0, Sum of external force = 0 (Newton 1st law)
 - Or applying Newton 2nd law
 - Free body diagram (reaction force: force exerted to the cell)
 - But cells are deformable: GG
 
-## Deformable cell
+### Deformable cell
 
 - Displacement field ($\Delta x$ inside the cell) is not uniform
 - Displacement is related to mechanical properties (stiffness)
 - Resolution down to molecular level is too much. Treat the cell as a continuum of infinitesimal elements (~100nm)
 
-### Stress
+#### Stress
 
 - Scaled **force**, averaged by area (the same unit as pressure), affected by shape
 - A **tensor** described by two vectors
@@ -210,7 +211,7 @@ A crawling cell uses pseudopod and forward attachment point to move forward.
 - Shear Stress: force perpendicular to the normal vector
 - Mixed: decompose to the two above first
 
-## Strain
+### Strain
 
 - Displacement rescaled (normalized) by the original length
 - Averaged deformation (dimension-less)
@@ -218,11 +219,11 @@ A crawling cell uses pseudopod and forward attachment point to move forward.
 - Shear strain: $\gamma = \frac{\delta}{L} = tan\theta \approx \theta$
 - Transverse strain: Poisson's ratio $\nu = -\epsilon_t / \epsilon_a > 0$
 
-# Stress-Strain relationships
+## Stress-Strain relationships
 
 - Linear (Young's modulus) -> nonlinear -> yield point (plastic change) -> ultimate -> break
 
-## Stress and strain fields
+### Stress and strain fields
 
 - Average force (stress) adn average displacement (strain) in the cell
 - Force and torque equilibrium (assuming little acceleration and rotation)
@@ -230,7 +231,7 @@ A crawling cell uses pseudopod and forward attachment point to move forward.
 - Experimental results: displacement field -> What we want: stress fields
 - Applying stress-strain relationships (Young's modulus, Poisson ratio, …)
 
-## Stress on a (linearly elastic) material
+### Stress on a (linearly elastic) material
 
 - Body force is insignificant to surface force
   - Large surface-to-volume ratio in small scales
@@ -243,7 +244,7 @@ A crawling cell uses pseudopod and forward attachment point to move forward.
   - Tensor representation: $\sigma_{ij, j} = 0$ (Balance of volume forces)
   - $\sigma_{ij} = \sigma_{ij}$ due to moment balance
 
-## Kinematics
+### Kinematics
 
 - Converting displacement to strain
 - Normal strain $\epsilon_{ii} = \frac{du}{di}$
@@ -252,7 +253,7 @@ A crawling cell uses pseudopod and forward attachment point to move forward.
   - continuous shear strain $\epsilon_{ij} = \gamma_{ij} / 2$
   - Symmetry: $\epsilon_{ij} = \epsilon_{ji}$, 6 independent strains
 
-## Constitutive equations
+### Constitutive equations
 
 6 stress and 6 strains = 36 parameters
 
@@ -263,17 +264,17 @@ For a linearly elastic material under small strain (< 1%)
 - Poisson ratio $\nu$ : $\nu = -\epsilon_{jj} / \epsilon_{ii}$. For biomaterials = 0.5
 - G = E / 2 (1 + ν) for small strain
 
-## Homogeneity
+### Homogeneity
 
 The scale we concern is much larger than the irregularities in the material.
 
 e.g. A collagen gel is homogenous in the scale of mm, not nm.
 
-## Isotropy
+### Isotropy
 
 In either direction, the response is the same.
 
-## Traction vector
+### Traction vector
 
 - Forces along the plane with xyz components
 - Force equilibrium: Traction forces = stresses * areas
@@ -281,29 +282,29 @@ In either direction, the response is the same.
 - Use: displacement (beads) -> strain -> stress -> traction force
   - With Green function (complicated)
 
-# Large deformation (>1%)
+## Large deformation (>1%)
 
 Deformation gradient (F)
 
   $\vec{B} = F\vec{A}$ for $\vec{A}$ deforms to $\vec{B}$
 
-## Principle directions of deformation
+### Principle directions of deformation
 
 Find eigenvalues and eigenvectors of $e = 0.5(FF^T-I)$
 
 - eigenvectors: principle directions
 - eigenvalues: strain
 
-# Rheology
+## Rheology
 - Fluid mechanics
 - Viscoelasticity: a subset
 
-## Fluid
+### Fluid
 - Shear stress -> continual deformation (flow)
 - Defined by density (ρ) and viscosity (η)
 - Increased viscosity = harder to push sideways
 
-## Viscosity
+### Viscosity
 - 1 poise = 0.1 Ns/m^2
 - water = 0.001 Ns/m^2
 - Newtonian fluid : viscosity independent of shear stress
@@ -311,17 +312,17 @@ Find eigenvalues and eigenvectors of $e = 0.5(FF^T-I)$
   - $$\tau = \eta \frac{du}{dy}$
   - The latter ($\frac{du}{dy}$) is called shear strain rate and velocity gradient
 
-### Stress balance inside a fluid
+#### Stress balance inside a fluid
 - Internal friction (viscosity) and external force (stress)
 - Shear strain $\gamma = \frac{\Delta x}{dy}$
 - Shear strain rate (velocity gradient) $\frac{du}{dy} = \frac{d}{dt}(\frac{\Delta x}{dy})$
 
-### Microscopic model of viscosity
+#### Microscopic model of viscosity
 - Particles move at different speeds at different layers
 - They also diffuse and bump the neighboring ones due to the speed difference.
 - Friction is proportional to velocity gradient (shear strain rate)
 
-### Non-Newtonian fluid
+#### Non-Newtonian fluid
 
 https://en.wikipedia.org/wiki/Non-Newtonian_fluid
 
@@ -330,7 +331,7 @@ https://en.wikipedia.org/wiki/Non-Newtonian_fluid
 - Ketchup: Shear thinning = pseudoplastic
 - Corn starch with water: shear thickening = dilatant
 
-## Viscosity fluid's strain in response to oscillatory stress
+### Viscosity fluid's strain in response to oscillatory stress
 
 https://en.wikipedia.org/wiki/Viscoelasticity
 
@@ -340,7 +341,7 @@ $\sigma = \sigma_0cos(\omega t)$, $\omega = 2 \pi f$
 - Elastic: in-phase
 - Viscosity: causing phase lag up to 90 degrees
 
-### Complex modulus (by Euler formula)
+#### Complex modulus (by Euler formula)
 
 $e^{ix} = cos(x) + isin(x)$
 
@@ -351,20 +352,20 @@ $e^{ix} = cos(x) + isin(x)$
   - Loss / damping modulus: $E_2 = \sigma_0sin\delta / \epsilon_0$
 - Complex shear modulus: $G^* = \frac{\tau^*}{\gamma^*}$
 
-## Hysteresis
+### Hysteresis
 - Viscous component: transforms mechanical energy into heat
 - In biomaterials, the loop is repeatable and independent of loading rate
 
-## Creep
+### Creep
 - Strain increases when holding constant stress
 - Reorganization of molecules
 - Movement of water (in most biomaterials)
 
-## Stress relaxation
+### Stress relaxation
 - Stress decreases when holding constant strain
 - Reorganization of molecules
 
-## Viscoelasticity Models
+### Viscoelasticity Models
 
 https://en.wikipedia.org/wiki/Viscoelasticity#Constitutive_models_of_linear_viscoelasticity
 
@@ -372,27 +373,27 @@ https://en.wikipedia.org/wiki/Viscoelasticity#Constitutive_models_of_linear_visc
 - Series: same stress, summing strain
 - Parallel: same strain, summing stress
 
-## Fluid mechanics
+### Fluid mechanics
 
 **Reference**
 
 Nelson biological physics ch5
 
-### Difference between solid and fluid mechanics
+#### Difference between solid and fluid mechanics
 - Solid: inertia and acceleration, time-dependent, no convection (-), constant density
 - Fluid: Convection (+), may have variable density
   - Lamellar flow: no inertia or time dependent terms involved
 
-### Force balance inside a fluid element
+#### Force balance inside a fluid element
 - Pressure (normal stress)
 - Friction, viscous force
 
-### General assumptions
+#### General assumptions
 - Steady flow: force balanced
 - Newtonian fluid: viscosity does not dependent on shear rate
 - Incompressible: constant density
 
-### Acceleration of the fluid
+#### Acceleration of the fluid
 
 $$
 dv(x, t) = v(x + dx, t + dt) - v(x, t)= \frac{\partial v}{\partial x}dx + \frac{\partial v}{\partial t}dt
@@ -414,7 +415,7 @@ $$
 a = \frac{\partial v}{\partial t} + v \cdot \nabla v
 $$
 
-### Net pressure force
+#### Net pressure force
 
 Notice the negative number (force is in the opposite direction of pressure gradient)
 
@@ -426,7 +427,7 @@ $$
 \delta p \approx (-\nabla p) dx_1dx_2dx_3
 $$
 
-### Viscosity and Newtonian fluid
+#### Viscosity and Newtonian fluid
 
 Shear stress: $\tau = \eta \frac{du_1}{dx_2}$ : linear flow profile between parallel plates
 
@@ -452,7 +453,7 @@ $$
 \delta f_v = \eta \nabla^2 v dx_1dx_2dx_3
 $$
 
-### Incompressibility
+#### Incompressibility
 
 Linear strain:
 
@@ -468,7 +469,7 @@ $$
 
 Incompressible: $\nabla \cdot v = 0$, i.e. divergence of velocity field = 0
 
-### Newton's second law
+#### Newton's second law
 
 $$
 F = ma = \rho dx_1dx_2dx_3 Y_i + \delta f^p + \delta f^v
@@ -488,11 +489,11 @@ $$
 - $\nabla p$: pressure term
 - $\eta \nabla^2 v$: viscous term
 
-### Microscopic model of fluid friction
+#### Microscopic model of fluid friction
 
 Velocity gradient across adjacent layers plus particle diffusion => momentum exchange and frictional drag
 
-### Particle drift and friction law (in small Re)
+#### Particle drift and friction law (in small Re)
 
 $F = \zeta v$, $\zeta$: drag coefficient
 
@@ -500,20 +501,20 @@ $F = \zeta v$, $\zeta$: drag coefficient
 - Electrophoresis: $F = q\epsilon = \zeta v$
 - Sedimentation of colloid particles: $f_s = -m_{net}g = \zeta v$
 
-### Reynolds number (Re)
+#### Reynolds number (Re)
 - Dimensionless property
 - Fluid runs around a particle
   - acceleration = $\frac{v^2}{R}$
   - viscous force = $\eta\frac{v}{R^2}$
 - Substitute into Navier-Stoke equation: $\frac{\rho v R}{\eta} = \frac{R^2}{\eta v}f_{ext} + 1$
 
-#### Large Re
+##### Large Re
 - Dominated by inertia
 - Fluid is mixed, turbulent flow with vortices
 - Examples: human in water, rockets
 - $f_{ext} \approx \rho \frac{v^2}{R}$
 
-#### Small Re
+##### Small Re
 - $\frac{\rho v R}{\eta} \ll 1$, $f_{ext} \approx \frac{\eta v}{R^2}$, drifting velocity proportional to drag force.
 - Dominated by viscous drag, laminar flow (Re < 10)
 - Acceleration and inertia term extremely small, time reversible
@@ -521,13 +522,13 @@ $F = \zeta v$, $\zeta$: drag coefficient
 - Reciprocal motion does not work (due to time reversibility)
 - Periodic movement (cilia) and rotational movement (flagella) break the symmetry of the drag coef. (and thus the drag force) and create propulsion.
 
-### Motion of fluid between parallel plates in small Re
+#### Motion of fluid between parallel plates in small Re
 - Applying the Navier-Stoke equation, ignoring the acceleration and body force terms. Only the pressure and the drag terms interact.
 - No slip boundary condition (velocity = 0 and the walls)
 - Parabolic flow profile
 - Flow $\propto pr^4$
 
-## Response of osteocyte to fluid flow
+### Response of osteocyte to fluid flow
 
 - Bone structure
   - Cortical bone
@@ -568,11 +569,11 @@ Where
 - $\nabla p$: pressure term
 - $\eta \nabla^2 v$: viscous term
 
-## Microscopic model of fluid friction
+### Microscopic model of fluid friction
 
 Velocity gradient across adjacent layers plus particle diffusion => momentum exchange and frictional drag
 
-## Particle drift and friction law (in small Re)
+### Particle drift and friction law (in small Re)
 
 $F = \zeta v$, $\zeta$: drag coefficient
 
@@ -580,20 +581,20 @@ $F = \zeta v$, $\zeta$: drag coefficient
 - Electrophoresis: $F = q\epsilon = \zeta v$
 - Sedimentation of colloid particles: $f_s = -m_{net}g = \zeta v$
 
-## Reynolds number (Re)
+### Reynolds number (Re)
 - Dimensionless property
 - Fluid runs around a particle
   - acceleration = $\frac{v^2}{R}$
   - viscous force = $\eta\frac{v}{R^2}$
 - Substitute into Navier-Stoke equation: $\frac{\rho v R}{\eta} = \frac{R^2}{\eta v}f_{ext} + 1$
 
-### Large Re
+#### Large Re
 - Dominated by inertia
 - Fluid is mixed, turbulent flow with vortices
 - Examples: human in water, rockets
 - $f_{ext} \approx \rho \frac{v^2}{R}$
 
-### Small Re
+#### Small Re
 - $\frac{\rho v R}{\eta} \ll 1$, $f_{ext} \approx \frac{\eta v}{R^2}$, drifting velocity proportional to drag force.
 - Dominated by viscous drag, laminar flow (Re < 10)
 - Acceleration and inertia term extremely small, time reversible
@@ -601,13 +602,13 @@ $F = \zeta v$, $\zeta$: drag coefficient
 - Reciprocal motion does not work (due to time reversibility)
 - Periodic movement (cilia) and rotational movement (flagella) break the symmetry of the drag coef. (and thus the drag force) and create propulsion.
 
-### Motion of fluid between parallel plates in small Re
+#### Motion of fluid between parallel plates in small Re
 - Applying the Navier-Stoke equation, ignoring the acceleration and body force terms. Only the pressure and the drag terms interact.
 - No slip boundary condition (velocity = 0 and the walls)
 - Parabolic flow profile
 - Flow $\propto pr^4$
 
-## Response of osteocyte to fluid flow
+### Response of osteocyte to fluid flow
 
 - Bone structure
   - Cordial bone

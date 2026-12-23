@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "course_notes/journal-format.md",
+                "file": "index.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "journal-format"
+              "title": "index"
             }
           }
         ]
@@ -210,19 +210,20 @@
   },
   "active": "e91da7f725e39246",
   "lastOpenFiles": [
-    "blog",
-    "course_notes/index.md",
+    "blog/新增 文字文件.txt",
     "course_notes/academic-writing-w1.md",
-    "academic_writing/index.md",
-    "course_notes/journal-format.md",
-    "course_notes/super-resolution-microscopy.md",
-    "course_notes/mechanobiology.md",
-    "course_notes/computational-cognitive-neuroscience.md",
-    "course_notes/applied-electricity.md",
-    "course_notes",
     "course_notes/academic-writing-w2.md",
-    "course_notes/academic-writing-w4.md",
     "course_notes/academic-writing-w3.md",
+    "course_notes/academic-writing-w4.md",
+    "course_notes/applied-electricity.md",
+    "course_notes/computational-cognitive-neuroscience.md",
+    "course_notes/index.md",
+    "course_notes/super-resolution-microscopy.md",
+    "course_notes/journal-format.md",
+    "course_notes/mechanobiology.md",
+    "blog",
+    "academic_writing/index.md",
+    "course_notes",
     "index.md",
     "academic_writing",
     "Untitled.md",
@@ -245,7 +246,6 @@
     "Obsidian.md",
     "daily/2026-12-12.md",
     "file:E:/Zotero/storage/UXP9GKLG/Brixi et al. - 2026 - Genome modelling and design across all domains of life with Evo 2.pdf",
-    "file:D:/Zotero/storage/X7GYKZLH/Area-Gomez et al. - 2019 - Mitochondria, OxPhos, and neurodegeneration cells are not just running out of gas.pdf",
     "img/@koivumaki2009-1782619996686.webp",
     "img/@koivumaki2009-1782619953930.webp",
     "img/@koivumaki2009-1782619908099.webp",
