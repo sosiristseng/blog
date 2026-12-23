@@ -204,11 +204,13 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "zk-prefixer:Create new unique note": false
     }
   },
-  "active": "e91da7f725e39246",
+  "active": "f20c4dff5e7cf8bb",
   "lastOpenFiles": [
+    "blog",
     "course_notes/index.md",
     "course_notes/academic-writing-w1.md",
     "academic_writing/index.md",
@@ -242,7 +244,6 @@
     "Zotero reference manager.md",
     "Obsidian.md",
     "daily/2026-12-12.md",
-    "md705/README-md705.md",
     "file:E:/Zotero/storage/UXP9GKLG/Brixi et al. - 2026 - Genome modelling and design across all domains of life with Evo 2.pdf",
     "file:D:/Zotero/storage/X7GYKZLH/Area-Gomez et al. - 2019 - Mitochondria, OxPhos, and neurodegeneration cells are not just running out of gas.pdf",
     "img/@koivumaki2009-1782619996686.webp",
