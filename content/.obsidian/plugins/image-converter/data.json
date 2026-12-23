@@ -128,12 +128,12 @@
       "name": "WebP 75",
       "folderPreset": "Default (Obsidian setting)",
       "filenamePreset": "NoteName-Timestamp",
-      "conversionPreset": "WEBP (75, no resizing)",
+      "conversionPreset": "WEBP (800 width)",
       "linkFormatPreset": "Default (Wikilink, Shortest)",
       "resizePreset": "Default (No Resize)"
     }
   ],
-  "selectedGlobalPreset": "",
+  "selectedGlobalPreset": "WebP 75",
   "linkFormatSettings": {
     "linkFormatPresets": [
       {
@@ -230,6 +230,7 @@
   "resizeCursorLocation": "none",
   "dropPasteCursorLocation": "back",
   "enableDropPaste": true,
+  "enableDropPasteConversion": true,
   "neverProcessFilenames": "",
   "modalBehavior": "never",
   "singleImageModalSettings": {
