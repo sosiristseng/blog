@@ -16,7 +16,9 @@
                 "file": "course_notes/journal-format.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -183,8 +185,8 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
             }
           }
         ],

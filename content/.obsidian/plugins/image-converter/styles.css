@@ -1226,9 +1226,10 @@ button.image-converter-encoder-detected:hover,
    nothing to a selector's specificity, so the figures below are unchanged */
 /* Container styling for captioned images. Specific enough (0,7,0) to win over a theme's
    display: block on image embeds (0,5,1), and in a note tab (0,9,0) over the alignment rules
-   (0,8,0 in Live Preview, 0,6,0 in Reading view) */
-.image-captions-enabled :is(.markdown-rendered, .markdown-source-view.mod-cm6) .internal-embed.media-embed.image-embed[alt]:where(:not(.image-converter-no-caption)),
-.image-captions-enabled .workspace-leaf-content[data-type="markdown"] :is(.markdown-rendered, .markdown-source-view.mod-cm6) .internal-embed.media-embed.image-embed[alt]:where(:not(.image-converter-no-caption)) {
+   (0,8,0 in Live Preview, 0,6,0 in Reading view). A vault image's embed, or a web image's
+   (.image-converter-web-embed, #321): :is() counts as its most specific part, (0,2,0) either way */
+.image-captions-enabled :is(.markdown-rendered, .markdown-source-view.mod-cm6) :is(.internal-embed.media-embed, .image-converter-web-embed).image-embed[alt]:where(:not(.image-converter-no-caption)),
+.image-captions-enabled .workspace-leaf-content[data-type="markdown"] :is(.markdown-rendered, .markdown-source-view.mod-cm6) :is(.internal-embed.media-embed, .image-converter-web-embed).image-embed[alt]:where(:not(.image-converter-no-caption)) {
 	display: flex;
 	flex-direction: column;
 	align-items: var(--image-converter-caption-align-items);
@@ -1239,8 +1240,8 @@ button.image-converter-encoder-detected:hover,
 /* Two captioned images on one line sit side by side, as they do without captions (#283). An
    unaligned captioned embed is an inline flex box: (0,8,0), and (0,10,0) in a note tab, over the
    rule above. An aligned one stays a block box, which the alignment rules place, or floats */
-.image-captions-enabled :is(.markdown-rendered, .markdown-source-view.mod-cm6) .internal-embed.media-embed.image-embed[alt]:not(.image-wrap, .image-no-wrap):where(:not(.image-converter-no-caption)),
-.image-captions-enabled .workspace-leaf-content[data-type="markdown"] :is(.markdown-rendered, .markdown-source-view.mod-cm6) .internal-embed.media-embed.image-embed[alt]:not(.image-wrap, .image-no-wrap):where(:not(.image-converter-no-caption)) {
+.image-captions-enabled :is(.markdown-rendered, .markdown-source-view.mod-cm6) :is(.internal-embed.media-embed, .image-converter-web-embed).image-embed[alt]:not(.image-wrap, .image-no-wrap):where(:not(.image-converter-no-caption)),
+.image-captions-enabled .workspace-leaf-content[data-type="markdown"] :is(.markdown-rendered, .markdown-source-view.mod-cm6) :is(.internal-embed.media-embed, .image-converter-web-embed).image-embed[alt]:not(.image-wrap, .image-no-wrap):where(:not(.image-converter-no-caption)) {
 	display: inline-flex;
 }
 
@@ -2340,10 +2341,15 @@ button.image-converter-encoder-detected:hover,
 /* CROP */
 .crop-tool-modal .modal {
 	position: fixed;
-	/* Centred; Crop.ts sets the width and height */
+	display: flex;
+	flex-direction: column;
+	/* Centred, and the same size for every image: the largest dialog Obsidian
+	   allows. The image is scaled to fit inside it */
 	top: 50%;
 	left: 50%;
 	transform: translate(-50%, -50%);
+	width: var(--dialog-max-width, 80vw);
+	height: var(--dialog-max-height, 85vh);
 	border-radius: var(--radius-m);
 	padding: 0;
 	overflow: hidden;
@@ -2353,9 +2359,15 @@ button.image-converter-encoder-detected:hover,
 	/* margin-top: auto; */
 }
 
+.crop-tool-modal .modal > .modal-content {
+	flex: 1;
+	min-height: 0;
+	overflow: hidden;
+}
+
 .crop-tool-modal .crop-modal-wrapper {
-	display: flex;
-	flex-direction: column;
+	display: grid;
+	grid-template-rows: auto minmax(0, 1fr) auto;
 	height: 100%;
 	background-color: var(--background-primary);
 	border-radius: var(--radius-m);
@@ -2376,7 +2388,11 @@ button.image-converter-encoder-detected:hover,
 	position: relative;
 	width: 100%;
 	height: 100%;
-	/* overflow: hidden; Contain the overlay */
+	display: grid;
+	grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+	place-items: center;
+	/* For the cqw and cqh below */
+	container-type: size;
 }
 
 .crop-tool-modal .crop-original-image {
@@ -2384,7 +2400,18 @@ button.image-converter-encoder-detected:hover,
 	max-height: 100%;
 	object-fit: contain;
 	display: block;
-	margin: auto;
+}
+
+/* Turned a quarter, the image shows as tall as it is wide: its width must fit
+   the crop area's height, and its height the area's width */
+.crop-tool-modal .crop-original-image.is-quarter-turned {
+	max-width: 100cqh;
+	max-height: 100cqw;
+}
+
+/* For a moment, while the crop dialog measures where the image is laid out */
+.crop-tool-modal .crop-original-image.is-measured {
+	transform: none !important;
 }
 
 /* Remove the separate overlay div since we're using box-shadow */
@@ -2399,6 +2426,11 @@ button.image-converter-encoder-detected:hover,
 	pointer-events: auto;
 	cursor: move;
 	z-index: 2;
+}
+
+/* Untouched, the selection is the whole image: a drag inside it draws a new one */
+.crop-tool-modal .selection-area.is-whole-image {
+	cursor: crosshair;
 }
 
 .crop-tool-modal .resize-handle {
@@ -2576,11 +2608,6 @@ button.image-converter-encoder-detected:hover,
 	justify-content: flex-end;
 	gap: var(--size-2-3);
 	background-color: var(--background-secondary);
-	position: absolute;
-	bottom: 0;
-	left: 0;
-	right: 0;
-	z-index: 3;
 }
 
 .crop-tool-modal .crop-modal-buttons button {
@@ -2610,8 +2637,16 @@ button.image-converter-encoder-detected:hover,
 	background-color: var(--interactive-accent-hover);
 }
 
+/* Save is off while a save is under way */
+.crop-tool-modal .crop-modal-buttons button:first-child:disabled,
+.crop-tool-modal .crop-modal-buttons button:first-child:disabled:hover {
+	opacity: 0.5;
+	cursor: progress;
+	background-color: var(--interactive-accent);
+}
+
 .crop-tool-modal .crop-modal-content {
-	flex: 1;
+	min-height: 0;
 	overflow: hidden;
 	position: relative;
 	padding: 16px;
@@ -2716,10 +2751,30 @@ button.image-converter-encoder-detected:hover,
 	background: var(--background-modifier-hover);
 }
 
+/* In perspective mode the turn, flip, rotation and zoom controls do nothing: dimmed, they do not move */
+.crop-tool-modal .transform-button:disabled,
+.crop-tool-modal .control-group:has(.slider:disabled) {
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+.crop-tool-modal .transform-button:disabled:hover {
+	background: var(--background-secondary);
+}
+
+.crop-tool-modal .slider:disabled::-webkit-slider-thumb {
+	cursor: not-allowed;
+}
+
+.crop-tool-modal .slider:disabled::-moz-range-thumb {
+	cursor: not-allowed;
+}
+
 /* Rotate / Zoom slider */
 .crop-tool-modal .image-controls {
 	display: flex;
-	gap: 20px;
+	flex-wrap: wrap;
+	gap: 6px 20px;
 	padding: 6px 0px;
 	border-bottom: 1px solid var(--background-modifier-border);
 }
@@ -2728,7 +2783,8 @@ button.image-converter-encoder-detected:hover,
 	display: flex;
 	align-items: center;
 	gap: 8px;
-	flex: 1;
+	flex: 1 1 160px;
+	min-width: 0;
 }
 
 .crop-tool-modal .control-label {
@@ -2738,6 +2794,7 @@ button.image-converter-encoder-detected:hover,
 
 .crop-tool-modal .slider {
 	flex: 1;
+	min-width: 0;
 	height: 6px;
 	appearance: none;
 	-webkit-appearance: none;
@@ -2773,11 +2830,12 @@ button.image-converter-encoder-detected:hover,
 
 /* Mobile-specific styles */
 @media screen and (max-width: 768px) {
+	/* The whole window, but for a margin */
 	.crop-tool-modal .modal {
-		width: calc(100% - var(--size-4-4));
-		height: calc(100% - var(--size-4-4));
-		max-height: 90vh;
-		margin: var(--size-4-2);
+		width: calc(100vw - var(--size-4-4));
+		height: calc(100vh - var(--size-4-4));
+		max-width: none;
+		max-height: none;
 	}
 
 	.crop-tool-modal .crop-modal-header {
@@ -3150,7 +3208,16 @@ button.image-converter-encoder-detected:hover,
    - A list, quote or indented line is laid out as its own block (flow-root), which sits next
      to the float instead of flowing under it, so its marker starts after the image and the
      measured indent stays right. Its width is auto, so it narrows beside the image: a theme
-     that sets a width on lines (Minimal, 0,6,1) would push it below instead. A line that holds
+     that sets a width on lines (Minimal, 0,6,1) would push it below instead. Minimal keeps
+     each line in the readable column with that width and auto margins, in a pane-wide
+     .cm-content: with width auto, those margins came to 0, and the line, and its text, took
+     the whole pane, past the column on both sides. Minimal's margin reads --content-margin,
+     which such a line sets to the column's offset, worked out as Minimal works out
+     --content-margin-start, but on the line: cssclasses wide and max set --line-width on the
+     note, and Minimal's own offset, worked out on body, keeps the default width. Only where
+     --content-margin is auto: a theme or snippet that sets it to a length keeps it, and a line
+     with width auto keeps that margin. No other theme of the 14 checked uses that variable.
+     A line that holds
      a wrapped image is left out: as its own block, it would keep the image to itself and stop
      the lines below from wrapping. It is its own block only while Obsidian measures it, which
      Obsidian does with the line's padding-inline-start cleared, so an image wrapped on the
@@ -3186,6 +3253,13 @@ button.image-converter-encoder-detected:hover,
 .workspace-leaf-content[data-type="markdown"] .markdown-source-view.mod-cm6 .cm-content:has(> .cm-line > .image-embed.image-wrap.image-position-left) > :is(.HyperMD-list-line, .HyperMD-quote, .image-converter-indented-line:not(.HyperMD-codeblock)):has(> .image-embed.image-wrap):not([style*="padding-inline-start"]) {
 	display: flow-root;
 	width: auto;
+}
+
+@container style(--content-margin: auto) {
+	.workspace-leaf-content[data-type="markdown"] .markdown-source-view.mod-cm6 .cm-content:has(> .cm-line > .image-embed.image-wrap.image-position-left) > :is(.HyperMD-list-line, .HyperMD-quote, .image-converter-indented-line:not(.HyperMD-codeblock)):not(:has(> .image-embed.image-wrap)),
+	.workspace-leaf-content[data-type="markdown"] .markdown-source-view.mod-cm6 .cm-content:has(> .cm-line > .image-embed.image-wrap.image-position-left) > :is(.HyperMD-list-line, .HyperMD-quote, .image-converter-indented-line:not(.HyperMD-codeblock)):has(> .image-embed.image-wrap):not([style*="padding-inline-start"]) {
+		--content-margin: max(calc(50% - var(--line-width) / 2), calc(50% - var(--max-width) / 2));
+	}
 }
 
 .workspace-leaf-content[data-type="markdown"] .markdown-source-view.mod-cm6 .cm-content > :is(.HyperMD-list-line, .HyperMD-quote, .image-converter-indented-line:not(.HyperMD-codeblock)):has(> .image-embed.image-wrap.image-position-left) {
@@ -3370,25 +3444,32 @@ button.image-converter-encoder-detected:hover,
 	text-align: center;
 }
 
-.image-convert-modal .modal-subtitle {
-	font-size: 0.9em;
-	color: #666;
-}
-
-.image-convert-modal .modal-header {
+/* The top of the batch windows: the title, what the window works on, and under them the warning.
+   Their classes are the plugin's own: Obsidian styles its own .modal-header, and on phones lays it
+   out as a row, which put these side by side in narrow columns (#564) */
+.image-convert-modal .image-converter-batch-header {
 	text-align: center;
-	margin-bottom: 1rem;
+	margin-bottom: 0.5rem;
 }
 
-.image-convert-modal .modal-subtitle {
-	margin-top: -18px;
+.image-convert-modal .image-converter-batch-title {
+	margin-bottom: 0;
 }
 
-.image-convert-modal .modal-warning {
-	margin-top: -10px;
+.image-convert-modal .image-converter-batch-subtitle {
+	margin: 0.25em 0 0;
+	font-size: 0.9em;
+	color: var(--text-muted);
+	/* A long note or folder name with no spaces wraps, rather than widening the window */
+	overflow-wrap: anywhere;
+}
+
+.image-convert-modal .image-converter-batch-warning {
+	margin: 0 0 var(--p-spacing, 1rem);
 	padding: 20px;
 	border-radius: 10px;
 	background-color: var(--background-secondary);
+	text-align: center;
 }
 
 .image-convert-modal .settings-container {
@@ -3805,6 +3886,16 @@ button.image-converter-encoder-detected:hover,
 
 .image-converter-grid-component {
 	min-height: 32px;
+}
+
+/* The image is saved without conversion: its format and quality do not apply. Dimmed as one, since
+   Obsidian dims a disabled dropdown and slider only a little, and the slider's value not at all. */
+.image-converter-conversion-off {
+	opacity: 0.4;
+}
+
+.image-converter-conversion-off :disabled {
+	opacity: 1;
 }
 
 /* Dropdown and slider styling for grid components - ensure proper alignment */
