@@ -36,7 +36,7 @@
       "yaml-keys-to-remove": []
     },
     "yaml-key-sort": {
-      "enabled": false,
+      "enabled": true,
       "yaml-key-priority-sort-order": [],
       "priority-keys-at-start-of-yaml": true,
       "yaml-sort-order-for-other-keys": "None"
@@ -54,9 +54,9 @@
       "update-on-file-contents-updated": "never"
     },
     "yaml-title": {
-      "enabled": false,
+      "enabled": true,
       "title-key": "title",
-      "mode": "filename"
+      "mode": "first-h1-or-filename-if-h1-missing"
     },
     "yaml-title-alias": {
       "enabled": false,
@@ -616,11 +616,11 @@
       "ending-word-ignore-characters": ".?!,:;'\")”’0123456789-"
     },
     "file-name-heading": {
-      "enabled": true
+      "enabled": false
     },
     "header-increment": {
       "enabled": true,
-      "start-at-h2": false
+      "start-at-h2": true
     },
     "headings-start-line": {
       "enabled": true
@@ -841,7 +841,10 @@
   "textAreaSettingsConvertedToListItemSettings": true,
   "defaultArrayStyleMovedToCommonStyles": true,
   "additionalFileExtensions": [],
-  "foldersToIgnore": [],
+  "foldersToIgnore": [
+    "_templates",
+    "img"
+  ],
   "filesToIgnore": [
     {
       "match": "^_templates/Zotero integration template\\.md$",
