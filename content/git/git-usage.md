@@ -1,82 +1,22 @@
 ---
-title: Git setup
+title: Git usage
+Created: 2026-12-26, 17:32:24
+Modified: 2026-12-26, 17:33:43
 tags:
   - development
-Created: 2026-12-26, 16:01:55
-Modified: 2026-12-26, 16:02:07
 ---
 
-# Git setup
-
-[Git](https://git-scm.com/) version control.
-
-## Setup Git
-
-**Windows**
-
-```powershell
-choco feature enable -n=useRememberedArgumentsForUpgrades
-choco install -y git.install --params "'/NoShellIntegration'"
-```
-
-**Ubuntu**
-
-Usually `git` is included in Ubuntu installation. To install the latest version of git:
-
-```sh
-sudo add-apt-repository -y ppa:git-core/ppa
-sudo apt update && sudo apt install -y git git-lfs
-```
-
-After `git` is installed, add user settings.
-
-```sh
-# Default is true on Windows machines
-git config --global user.name yourname
-git config --global user.email yourname@company.com
-```
-
-## Settings
-
-See [git config docs](https://git-scm.com/docs/git-config).
-
-### Force Git to use `LF` line endings in Windows
-
-```sh
-# Default is true on Windows machines
-git config --global core.autocrlf false
-git config --global core.eol lf
-```
-
-To apply the setting to all files in the repository, run:
-
-```sh
-git add --update --renormalize
-```
-
-### Rebase settings
-
-```sh
-git config --global pull.rebase true
-git config --global rebase.autoSquash true
-git config --global rebase.autoStash true
-```
-
-### Login to GitHub and GitLab via SSH keys
-
-See [this post](./git/git-ssh-login.md).
-
-## Usage
+# Git usage
 
 - [Git reference](https://git-scm.com/docs)
 - [Git cheat sheet (pdf)](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
 - [When you screw up git](https://ohshitgit.com/)
 
-### What is `HEAD`
+## What is `HEAD`
 
 `HEAD`: the current state.
 
-### Download (clone) a repository
+## Download (clone) a repository
 
 [Clone](https://git-scm.com/docs/git-clone) a git repo from a remote repository:
 
@@ -96,7 +36,7 @@ If there are submodule(s) in the Git repository, use the `--recursive` option to
 git clone $url --recursive
 ```
 
-### Make changes and commit
+## Make changes and commit
 
 ```sh
 git status      # The current state of the repository.
@@ -107,7 +47,7 @@ git commit -am "Commit message" # Commit modified files without having to run gi
 git revert <SHA>                # Make a counter commit to undo the changes. The tracked files will go back to the <SHA> commit.
 ```
 
-### Synchronize with remote
+## Synchronize with remote
 
 ```sh
 git fetch # Download objects and refs from another repository without really pull in the changes
@@ -117,7 +57,7 @@ git push --set-upstream <remote> <name-of-your-branch>  # Setup remote url befor
 git pull <remote>  # Pull changes from the remote
 ```
 
-### Git Stash
+## Git Stash
 
 Temporarily storing untracked files.
 
@@ -126,7 +66,7 @@ git stash -u   # Store current work with untracked files
 git stash pop  # Bring stashed work back to the working directory
 ```
 
-### List Changed Files With Certain Extension(s)
+## List Changed Files With Certain Extension(s)
 
 For example, how to find changed PHP files between latest and the commit before it. [source](https://stackoverflow.com/questions/4734300/git-changed-file-names-with-certain-extension)
 
@@ -140,7 +80,7 @@ If the shell does not support the glob pattern, use `grep`
 git diff --name-only HEAD~1 HEAD | grep .php
 ```
 
-### Work with branches
+## Work with branches
 
 ```sh
 git branch <branch_name>    # Create a new branch
@@ -154,7 +94,7 @@ git switch <branch_name>    # Switch to a specified branch. If the branch name d
 git merge  <branch_name>    # Merge the branch into the current branch
 ```
 
-### Reset
+## Reset
 
 - Mixed reset (default): discard untracked files, but the changed files are preserved but not marked for commit.
 - Hard reset: Resets the index and working tree. Any changes to tracked files in the working tree since `commit` are discarded.
@@ -165,14 +105,14 @@ git reset --hard $SHA   # Reset git history to a specific commit
 git reset HEAD~         # Reset state to the previous commit (~)
 ```
 
-### Submodules
+## Submodules
 
 Frequently used commands for Git submodules.
 
 - [gitaarik's Gist](https://gist.github.com/gitaarik/8735255)
 - [Git docs](https://git-scm.com/docs/gitsubmodules)
 
-#### Add a submodule
+### Add a submodule
 
 TO add the reference to another git project as a submodule:
 
@@ -191,7 +131,7 @@ Add you will see the file `.gitmodules` with information about the submodule(s).
 	url = https://github.com/HEIGE-PCloud/DoIt.git
 ```
 
-#### Track a specific branch in the submodule
+### Track a specific branch in the submodule
 
 With `-b $branch` option
 
@@ -205,7 +145,7 @@ Or `set-branch -b  $branch` if you already have added a submodule
 git submodule set-branch -b  $branch $path
 ```
 
-#### Update all Git submodules to the latest commit
+### Update all Git submodules to the latest commit
 
 From a [stackOverflow post](https://stackoverflow.com/questions/5828324/update-git-submodule-to-latest-commit-on-origin/5828396#5828396) and [Git docs](https://git-scm.com/docs/git-submodule#Documentation/git-submodule.txt-update--init--remote-N--no-fetch--no-recommend-shallow-f--force--checkout--rebase--merge--referenceltrepositorygt--depthltdepthgt--recursive--jobsltngt--no-single-branch--filterltfilterspecgt--ltpathgt82308203)
 
@@ -215,7 +155,7 @@ git submodule update --remote --merge
 
 For automated updates by bots, see [automatic dependency update](../../../blog/github/gha-auto-deps-update.md).
 
-#### Remove a submodule
+### Remove a submodule
 
 From [Git docs](https://git-scm.com/docs/gitsubmodules)
 
@@ -228,7 +168,7 @@ git rm <submodule path> && git commit
 rm -rf $GIT_DIR/modules/$name/
 ```
 
-### Orphan branches
+## Orphan branches
 
 Orphan branches are unrelated to other branches in repo history. The most common example is the `gh-pages` branch holding built webpages for GitHub pages.
 
@@ -236,7 +176,7 @@ Orphan branches are unrelated to other branches in repo history. The most common
 git branch --orphan <branch_name>  # Create a orphan branch
 ```
 
-### Remove files completely
+## Remove files completely
 
 In case you have committed big binary file(s) or sensitive data into your git repo and want to remove them completely.
 
@@ -260,7 +200,7 @@ To remove sensitive content
 git filter-repo --use-base-name --path $SENSITIVE_FILE --invert-paths
 ```
 
-### Erase all history
+## Erase all history
 
 Erase all commits and history in the Git repo to start over with all the current files. This also clears big file records in the Git database.
 

@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "llm/engines.md",
+                "file": "git/git-setup.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "engines"
+              "title": "git-setup"
             }
           }
         ]
@@ -156,7 +156,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "llm/engines.md",
+                "file": "git/git-setup.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -210,10 +210,12 @@
   },
   "active": "0bb09a941f219b30",
   "lastOpenFiles": [
+    "git/git-usage.md",
+    "git/git-setup.md",
+    "llm/engines.md",
     "llm/frontends.md",
     "llm/index.md",
     "llm/models.md",
-    "llm/engines.md",
     "julia/index.md",
     "julia/julia-stack.md",
     "julia/julia-setup.md",
@@ -234,8 +236,6 @@
     "linux/fstab.md",
     "linux/heredoc.md",
     "linux/ibus.md",
-    "linux/kill-cmd.md",
-    "linux/local-time-linux.md",
     "windows",
     "linux",
     "llm",
