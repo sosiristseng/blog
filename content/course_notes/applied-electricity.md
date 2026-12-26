@@ -1,8 +1,7 @@
 ---
-tags:
-  - school
+tags: []
 Created: 2026-12-19, 16:00:55
-Modified: 2026-12-23, 12:30:26
+Modified: 2026-12-26, 14:55:32
 title: Applied electricity
 ---
 

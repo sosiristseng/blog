@@ -1,0 +1,111 @@
+---
+title: WSL2
+tags:
+  - linux
+  - windows
+Created: 2026-12-26, 16:19:51
+Modified: 2026-12-26, 16:24:44
+---
+
+# WSL2
+
+Set up Windows subsystem for Linux 2 ([WSL2](https://docs.microsoft.com/en-us/windows/wsl/)) for Linux development experience in Windows 10 and 11.
+
+## Install
+
+Open powershell with administrator privilege, [run the following command](https://devblogs.microsoft.com/commandline/install-wsl-with-a-single-command-now-available-in-windows-10-version-2004-and-higher/) in the host. This will install Ubuntu by default. Reboot after completion.
+
+```powershell
+wsl --install
+```
+
+## WSL2 post-install (optional) setup
+
+### Backup the virtual disk
+
+To pack the virtual disk of the WSL system.
+
+```powershell
+wsl --export Ubuntu .\Ubuntu\ext4.tar
+```
+
+To move the WSL virtual disk file to another disk (in this example, `D:\`), run the following commands in Windows :[^export-import][^move]
+
+```powershell
+wsl --export Ubuntu .\Ubuntu\ext4.tar
+wsl --unregister Ubuntu
+wsl --import Ubuntu D:\Ubuntu\ .\Ubuntu\ext4.tar
+```
+
+### Set default login user
+
+Edit `/etc/wsl.conf` in the WSL. You may need to set the default user if you have moved the virtual disk file of the WSL distribution.
+
+```txt {filename="/etc/wsl.conf"}
+[user]
+default=username
+```
+
+### Host settings for WSL
+
+Edit `.wslconfig` [^wslconfig] in your Windows home directory (`%USERPROFILE%`).
+
+For example,
+
+```txt {filename="~/.wslconfig"}
+[wsl2]
+memory=20GB              # How much memory to assign to the WSL2 VM.
+swap=8GB                 # How much swap space to add to the WSL2 VM. 0 for no swap file.
+swapfile=C:\\temp\\wsl-swap.vhdx # Sets swap file path location, default is %USERPROFILE%\AppData\Local\Temp\swap.vhdx. Useful if your C drive has limited disk space.
+```
+
+### Auto reclaim RAM and disk space
+
+Edit `.wslconfig` [^wslconfig] in your Windows home directory (`%USERPROFILE%`). [^autoreclaim]
+
+```txt {filename="~/.wslconfig"}
+[experimental]
+autoMemoryReclaim=dropCache  # Reclaim RAM usage
+sparseVhd=true               # Reclaim virtual disk (vhd) usage
+```
+
+## Maintenance
+
+### Update kernel
+
+To (manually) update the WSL kernel, run the following commands with administrator privileges:
+
+```powershell
+wsl --shutdown
+wsl --update
+```
+
+### Reclaim virtual disk space
+
+#### Optimize-VHD
+
+> [!NOTE]
+> `Optimize-VHD` command is not available in Windows Home edition.
+
+To reclaim disk space from virtual hard disks (VHDs), run the following commands with administrator privileges :[^optimize-vhd]
+
+```powershell
+wsl --shutdown
+Optimize-VHD -Path <path-to.vhdx> -Mode Full
+```
+
+#### Export and re-import
+
+Alternatively, export the VHD as a tar file and reimport it again.
+
+## Caveats about WSL2
+
+### Poor filesystem performance across OSes
+
+Cross-OS file access (e.g., accessing `/mnt/c` in WSL) is more than one order of magnitude (10x) slower than accessing natively (e.g., `/home/user/`).
+
+[^export-import]: https://learn.microsoft.com/zh-tw/windows/wsl/basic-commands#import-and-export-a-distribution
+[^move]: https://blog.iany.me/2020/06/move-wsl-to-another-drive/
+[^wslconfig]: https://learn.microsoft.com/zh-tw/windows/wsl/wsl-config
+[^autoreclaim]: https://devblogs.microsoft.com/commandline/windows-subsystem-for-linux-september-2023-update/
+[^optimize-vhd]: https://blog.miniasp.com/post/2023/05/14/Shrink-your-WSL2-Virtual-Disks-and-Docker-Images-and-Reclaim-Disk-Space
