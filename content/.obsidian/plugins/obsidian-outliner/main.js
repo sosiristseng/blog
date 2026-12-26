@@ -268,6 +268,10 @@ function isRangesIntersects(a, b) {
     return cmpPos(a[1], b[0]) >= 0 && cmpPos(a[0], b[1]) <= 0;
 }
 function recalculateNumericBullets(root) {
+    const mode = root.getOrderedListRenumbering();
+    if (mode === "disabled") {
+        return;
+    }
     const selections = root.getSelections();
     const positionsByLine = new Map();
     for (const { anchor, head } of selections) {
@@ -300,9 +304,12 @@ function recalculateNumericBullets(root) {
     }
     let line = root.getContentStart().line;
     function visit(parent) {
-        let index = 1;
+        let index = mode === "keep-first-number" ? parent.getOrderedStart() : 1;
         for (const child of parent.getChildren()) {
             if (/\d+\./.test(child.getBullet())) {
+                if (index === null) {
+                    index = parseInt(/\d+/.exec(child.getBullet())[0], 10);
+                }
                 renumber(child, `${index++}.`, line);
             }
             line += child.getLineCount();
@@ -330,6 +337,24 @@ class List {
     }
     getID() {
         return this.id;
+    }
+    getOrderedStart() {
+        if (this.orderedStart === undefined) {
+            const first = this.children.find((child) => /\d+\./.test(child.bullet));
+            this.orderedStart = first
+                ? parseInt(/\d+/.exec(first.bullet)[0], 10)
+                : null;
+        }
+        return this.orderedStart;
+    }
+    setOrderedStart(start) {
+        this.orderedStart = start;
+    }
+    preserveOrderedStart() {
+        // Reordering must not change a level's start before its first lazy read.
+        if (this.root.getOrderedListRenumbering() === "keep-first-number") {
+            this.getOrderedStart();
+        }
     }
     getNotesIndent() {
         return this.notesIndent;
@@ -490,6 +515,7 @@ class List {
         return this.parent;
     }
     addBeforeAll(list) {
+        this.preserveOrderedStart();
         this.children.unshift(list);
         list.parent = this;
     }
@@ -498,16 +524,19 @@ class List {
         list.parent = this;
     }
     removeChild(list) {
+        this.preserveOrderedStart();
         const i = this.children.indexOf(list);
         this.children.splice(i, 1);
         list.parent = null;
     }
     addBefore(before, list) {
+        this.preserveOrderedStart();
         const i = this.children.indexOf(before);
         this.children.splice(i, 0, list);
         list.parent = this;
     }
     addAfter(before, list) {
+        this.preserveOrderedStart();
         const i = this.children.indexOf(before);
         this.children.splice(i + 1, 0, list);
         list.parent = this;
@@ -543,6 +572,7 @@ class List {
         clone.id = this.id;
         clone.lines = this.lines.concat();
         clone.notesIndent = this.notesIndent;
+        clone.orderedStart = this.orderedStart;
         for (const child of this.children) {
             clone.addAfterAll(child.clone(newRoot));
         }
@@ -550,12 +580,19 @@ class List {
     }
 }
 class Root {
-    constructor(start, end, selections) {
+    constructor(start, end, selections, orderedListRenumbering = "start-from-1") {
         this.start = start;
         this.end = end;
+        this.orderedListRenumbering = orderedListRenumbering;
         this.rootList = new List(this, "", "", "", "", "", false);
         this.selections = [];
         this.replaceSelections(selections);
+    }
+    getOrderedListRenumbering() {
+        return this.orderedListRenumbering;
+    }
+    getOrderedStart() {
+        return this.rootList.getOrderedStart();
     }
     getRootList() {
         return this.rootList;
@@ -673,7 +710,7 @@ class Root {
         return res.replace(/\n$/, "");
     }
     clone() {
-        const clone = new Root({ ...this.start }, { ...this.end }, this.getSelections());
+        const clone = new Root({ ...this.start }, { ...this.end }, this.getSelections(), this.orderedListRenumbering);
         clone.rootList = this.rootList.clone(clone);
         return clone;
     }
@@ -2022,6 +2059,18 @@ class CreateNewItem {
             }
         }
         list.replaceLines(oldLines);
+        if (/^\d+\./.test(newList.getBullet())) {
+            if (onChildLevel && !hasChildren) {
+                newList.replateBullet("1.");
+            }
+            else if (root.getOrderedListRenumbering() === "disabled") {
+                const prev = newList.getParent().getPrevSiblingOf(newList);
+                const prevNumber = prev && /^(\d+)\./.exec(prev.getBullet());
+                if (prevNumber) {
+                    newList.replateBullet(`${parseInt(prevNumber[1], 10) + 1}.`);
+                }
+            }
+        }
         // Extra spaces/tabs count as content characters: only offset zero keeps
         // typing above; an offset cursor stays at its original position below.
         const keepCursorOnOriginal = insertBefore && !atContentStart;
@@ -2309,8 +2358,15 @@ class IndentList {
         if (indentChars === "") {
             indentChars = this.defaultIndentChars;
         }
+        const startsNewSublist = prev.isEmpty();
         parent.removeChild(list);
         prev.addAfterAll(list);
+        if (startsNewSublist &&
+            root.getOrderedListRenumbering() === "keep-first-number" &&
+            /^\d+\./.test(list.getBullet())) {
+            // Renumber below so the original marker width still maps the cursor.
+            prev.setOrderedStart(1);
+        }
         list.indentContent(indentPos, indentChars);
         const listStartLineAfter = root.getContentLinesRangeOf(list)[0];
         const lineDiff = listStartLineAfter - listStartLineBefore;
@@ -2491,14 +2547,12 @@ class ListsMovementCommands {
             icon: "indent",
             name: "Indent the list and sublists",
             editorCallback: createEditorCallback(this.indentList),
-            hotkeys: [],
         });
         this.plugin.addCommand({
             id: "outdent-list",
             icon: "outdent",
             name: "Outdent the list and sublists",
             editorCallback: createEditorCallback(this.outdentList),
-            hotkeys: [],
         });
     }
     async unload() { }
@@ -2728,6 +2782,24 @@ class ObsidianOutlinerPluginSettingTab extends obsidian.PluginSettingTab {
                 });
             },
         }, {
+            name: "Ordered list renumbering",
+            desc: "Choose how Outliner renumbers ordered lists when items are added, moved or indented. This does not disable Obsidian’s own Smart lists behavior.",
+            render: (setting) => {
+                setting.addDropdown((dropdown) => {
+                    dropdown
+                        .addOptions({
+                        "start-from-1": "Always start from 1",
+                        "keep-first-number": "Start from the first item's number",
+                        disabled: "Don't renumber automatically",
+                    })
+                        .setValue(this.settings.orderedListRenumbering)
+                        .onChange(async (value) => {
+                        this.settings.orderedListRenumbering = value;
+                        await this.settings.save();
+                    });
+                });
+            },
+        }, {
             name: "Debug mode",
             desc: "Open DevTools (Command+Option+I or Control+Shift+I) to copy the debug logs.",
             render: (setting) => {
@@ -2843,12 +2915,6 @@ class SystemInfo {
             id: "system-info",
             name: "Show System Info",
             callback: this.callback,
-            hotkeys: [
-                {
-                    modifiers: ["Mod", "Shift", "Alt"],
-                    key: "I",
-                },
-            ],
         });
     }
     async unload() { }
@@ -2975,6 +3041,7 @@ class VerticalLinesPluginValue {
         return null;
     }
     getRenderedIndent(indent, rootIndent, renderedFrom, renderedTo) {
+        var _a;
         if (!indent.startsWith(rootIndent)) {
             return null;
         }
@@ -3002,7 +3069,14 @@ class VerticalLinesPluginValue {
                 const origin = this.view.coordsAtPos(originOffset, -1);
                 const edge = this.view.coordsAtPos(edgeOffset, -1);
                 if (origin && edge) {
-                    return edge.right - origin.left;
+                    // Obsidian can pad an indent unit beyond its last space. When the
+                    // indent ends with such a unit, measure the unit's box instead.
+                    const { node, offset } = this.view.domAtPos(edgeOffset, -1);
+                    const unit = (_a = node.parentElement) === null || _a === void 0 ? void 0 : _a.closest(".cm-indent");
+                    const right = unit && offset === node.textContent.length
+                        ? unit.getBoundingClientRect().right
+                        : edge.right;
+                    return right - origin.left;
                 }
             }
         }
@@ -3035,7 +3109,12 @@ class VerticalLinesPluginValue {
             return;
         }
         const coords = this.view.coordsAtPos(fromOffset, 1);
-        if (!coords && fromOffset >= visibleFrom) {
+        // A selected ancestor can be retained in a separate rendered range, with
+        // an unrendered gap before the viewport. Only reject missing coordinates
+        // inside a rendered range; ancestors in a gap can use visible children.
+        if (!coords &&
+            fromOffset >= visibleFrom &&
+            this.view.visibleRanges.some(({ from, to }) => fromOffset >= from && fromOffset <= to)) {
             return;
         }
         const context = parentCtx !== null && parentCtx !== void 0 ? parentCtx : { rootIndent: indent, rootLeft: coords === null || coords === void 0 ? void 0 : coords.left };
@@ -3659,7 +3738,7 @@ class Parser {
         const root = new Root({ line: listStartLine, ch: 0 }, { line: listEndLine, ch: editor.getLine(listEndLine).length }, editor.listSelections().map((r) => ({
             anchor: { line: r.anchor.line, ch: r.anchor.ch },
             head: { line: r.head.line, ch: r.head.ch },
-        })));
+        })), this.settings.orderedListRenumbering);
         let currentParent = root.getRootList();
         let currentList = null;
         let currentIndent = rootIndent;
@@ -3803,6 +3882,7 @@ const DEFAULT_SETTINGS = {
     betterTab: true,
     selectAll: true,
     expandSelection: false,
+    orderedListRenumbering: "start-from-1",
     listLines: false,
     listLineAction: "toggle-folding",
     dnd: true,
@@ -3867,6 +3947,12 @@ class Settings {
     }
     set betterListsStyles(value) {
         this.set("styleLists", value);
+    }
+    get orderedListRenumbering() {
+        return this.values.orderedListRenumbering;
+    }
+    set orderedListRenumbering(value) {
+        this.set("orderedListRenumbering", value);
     }
     get verticalLines() {
         return this.values.listLines;
