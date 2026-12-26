@@ -6,7 +6,7 @@ tags:
   - python
   - toml
 Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:27:59
+Modified: 2026-12-26, 20:40:35
 ---
 
 # Parse Julia manifest version
