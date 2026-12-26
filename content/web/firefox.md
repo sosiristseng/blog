@@ -1,8 +1,9 @@
 ---
 title: Firefox
-tags: []
+tags:
+  - web
 created: 2026-12-26, 16:11:33
-modified: 2026-12-26, 16:11:57
+modified: 2026-12-26, 22:10:17
 ---
 
 # Firefox

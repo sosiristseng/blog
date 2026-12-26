@@ -3,8 +3,9 @@ title: Batch compress files
 date: 2025-11-10
 tags:
   - cli
+  - linux
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 21:38:44
+modified: 2026-12-26, 21:58:25
 ---
 
 # Batch compress files

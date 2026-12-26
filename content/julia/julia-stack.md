@@ -1,9 +1,9 @@
 ---
 title: Julia stack
 tags:
-  - julia
+  - dev/julia
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:03:57
+modified: 2026-12-26, 21:56:31
 ---
 
 # Julia stack

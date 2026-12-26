@@ -1,8 +1,9 @@
 ---
 title: Brave
-tags: []
+tags:
+  - web
 created: 2026-12-26, 16:16:57
-modified: 2026-12-26, 16:59:06
+modified: 2026-12-26, 22:10:24
 ---
 
 # Brave

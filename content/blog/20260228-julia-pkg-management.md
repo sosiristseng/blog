@@ -2,9 +2,9 @@
 title: Package management in Julia
 date: 2026-02-28
 tags:
-  - julia
+  - dev/julia
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:02:06
+modified: 2026-12-26, 21:48:56
 ---
 
 # Package management in Julia

@@ -4,7 +4,7 @@ created: 2026-12-26, 15:47:32
 modified: 2026-12-26, 15:53:22
 tags:
   - bookmarks
-  - development
+  - dev
 ---
 
 # Python editors

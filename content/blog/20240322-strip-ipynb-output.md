@@ -3,8 +3,8 @@ title: Strip Jupyter Notebook Output
 date: 2024-03-22
 tags:
   - git
-  - jupyter-notebook
-  - python
+  - dev/jupyter-notebook
+  - dev/python
 created: 2026-12-26, 20:01:16
 modified: 2026-12-26, 21:01:24
 ---

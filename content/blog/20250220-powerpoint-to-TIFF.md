@@ -1,11 +1,10 @@
 ---
 title: Convert powerpoint slides to TIFF images
 tags:
-  - document-processing
+  - doc
   - research
-  - windows
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:01:59
+modified: 2026-12-26, 21:49:19
 ---
 
 # Convert powerpoint slides to TIFF images

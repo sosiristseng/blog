@@ -2,8 +2,9 @@
 title: Web hosting
 tags:
   - bookmarks
+  - web
 created: 2026-12-26, 15:08:28
-modified: 2026-12-26, 15:56:30
+modified: 2026-12-26, 22:06:53
 ---
 
 # Web hosting

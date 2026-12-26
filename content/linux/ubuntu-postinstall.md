@@ -2,7 +2,7 @@
 title: Ubuntu postinstall
 tags: []
 created: 2026-12-26, 16:19:51
-modified: 2026-12-26, 16:45:18
+modified: 2026-12-26, 22:05:15
 ---
 
 # Ubuntu postinstall
@@ -23,12 +23,12 @@ sudo apt clean && sudo apt update && sudo apt full-upgrade -y
 sudo apt update && sudo apt install -y apt-transport-https ca-certificates curl git gnupg-agent software-properties-common
 ```
 
-- [docker](docker.md)
-- [firefox](web/firefox.md)
-- [vscode](vscode.md)
-- [cuda](cuda.md)
-- [git](git/_index.md)
-- [brave](web/brave.md)
+- [[docker]]
+- [[firefox]]
+- [[vscode]]
+- [[cuda]]
+- [[git-setup|git]]
+- [[brave]]
 
 ### qBittorrent
 
@@ -121,12 +121,14 @@ sudo apt install -y kio-extras gnome-keyring ppa-purge kubuntu-restricted-extras
 
 ## System tweaks
 
-Input methods
+Set up input methods
 
-  - [fcitx](fcitx5.md)
-  - [ibus](ibus.md)
+  - [[fcitx]]
+  - [[ibus]]
 
-[Linux Themes](themes-linux.md)
+### Themes
+
+- [[themes-linux|Linux Themes]]
 
 ### Fix locales
 

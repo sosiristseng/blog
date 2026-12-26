@@ -3,8 +3,9 @@ title: Text mode at boot
 date: 2025-11-30
 tags:
   - gpu
+  - linux
 created: 2026-12-26, 16:19:51
-modified: 2026-12-26, 16:38:49
+modified: 2026-12-26, 22:06:23
 ---
 
 # Text mode at boot

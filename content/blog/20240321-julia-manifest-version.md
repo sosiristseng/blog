@@ -2,8 +2,8 @@
 title: Parse Julia manifest version
 date: 2024-03-21
 tags:
-  - julia
-  - python
+  - dev/julia
+  - dev/python
 created: 2026-12-26, 20:01:16
 modified: 2026-12-26, 21:39:55
 ---

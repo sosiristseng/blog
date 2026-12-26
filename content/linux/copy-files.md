@@ -3,19 +3,18 @@ title: Copy files
 tags:
   - cli
   - linux
-  - ssh
   - windows
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 17:07:49
+modified: 2026-12-26, 21:59:08
 ---
 
 # Copy files
 
 How to copy files with command-line tools.
 
-## Windows-specific tools
+## Windows
 
-- [robocopy](robocopy.md)
+- [[robocopy]]
 ## tar
 
 `tar` and pipes can copy file system trees directly, preserving permissions.

@@ -1,7 +1,7 @@
 ---
 title: Microsoft Word
 tags:
-  - document-processing
+  - doc
   - research
 created: 2026-12-26, 15:07:20
 modified: 2026-12-26, 16:23:44

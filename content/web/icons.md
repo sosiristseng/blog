@@ -2,8 +2,9 @@
 title: Icons
 tags:
   - bookmarks
+  - web
 created: 2026-12-26, 15:59:08
-modified: 2026-12-26, 15:59:15
+modified: 2026-12-26, 22:10:29
 ---
 
 # Icons

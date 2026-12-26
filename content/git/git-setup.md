@@ -1,9 +1,9 @@
 ---
 title: Git setup
 tags:
-  - development
+  - git
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:03:18
+modified: 2026-12-26, 21:50:30
 ---
 
 # Git setup

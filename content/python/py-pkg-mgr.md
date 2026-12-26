@@ -4,7 +4,7 @@ created: 2026-12-26, 15:46:28
 modified: 2026-12-26, 15:57:27
 tags:
   - bookmarks
-  - development
+  - dev
 ---
 
 # Python package managers

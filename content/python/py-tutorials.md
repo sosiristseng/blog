@@ -4,7 +4,7 @@ created: 2026-12-26, 15:48:45
 modified: 2026-12-26, 15:53:29
 tags:
   - bookmarks
-  - development
+  - dev
 ---
 
 # Python Tutorials

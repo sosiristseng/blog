@@ -4,7 +4,7 @@ created: 2026-12-26, 15:52:15
 modified: 2026-12-26, 15:53:07
 tags:
   - bookmarks
-  - development
+  - dev
 ---
 
 # Python in GitHub actions

@@ -3,7 +3,7 @@ title: Obsidian
 created: 2026-12-26, 14:59:51
 modified: 2026-12-26, 15:03:23
 tags:
-  - document-processing
+  - doc
   - markdown
 ---
 

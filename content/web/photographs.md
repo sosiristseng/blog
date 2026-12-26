@@ -2,8 +2,9 @@
 title: Photographs
 tags:
   - bookmarks
+  - web
 created: 2026-12-26, 15:55:52
-modified: 2026-12-26, 15:56:15
+modified: 2026-12-26, 22:10:42
 ---
 
 # Photographs

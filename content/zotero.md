@@ -3,7 +3,7 @@ title: Zotero
 created: 2026-12-26, 14:55:00
 modified: 2026-12-26, 15:00:42
 tags:
-  - document-processing
+  - doc
   - research
 ---
 

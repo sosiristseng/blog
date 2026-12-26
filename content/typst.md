@@ -1,7 +1,7 @@
 ---
 title: Typst
 tags:
-  - document-processing
+  - doc
 created: 2026-12-26, 15:42:36
 modified: 2026-12-26, 15:43:22
 ---

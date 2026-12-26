@@ -4,7 +4,7 @@ tags:
   - cli
   - disk
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 17:07:10
+modified: 2026-12-26, 22:00:01
 ---
 
 # Disk management

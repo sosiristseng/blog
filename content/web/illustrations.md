@@ -2,8 +2,9 @@
 title: illustrations
 tags:
   - bookmarks
+  - web
 created: 2026-12-26, 15:58:58
-modified: 2026-12-26, 15:59:05
+modified: 2026-12-26, 22:10:26
 ---
 
 # illustrations

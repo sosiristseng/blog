@@ -2,10 +2,10 @@
 title: Julia GitHub actions
 date: 2024-04-25
 tags:
-  - development
-  - github
+  - dev/julia
+  - git/github
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:03:49
+modified: 2026-12-26, 21:56:10
 ---
 
 # Julia GitHub actions
@@ -18,8 +18,6 @@ modified: 2026-12-26, 21:03:49
 - https://github.com/julia-actions/cache is a shortcut action to cache Julia artifacts, packages, and registries.
 - https://github.com/julia-actions/julia-docdeploy deploys documentation.
 - https://github.com/julia-actions/julia-processcoverage generates test coverage data.
-
-<!--more-->
 
 Example workflow:
 

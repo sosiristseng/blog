@@ -1,9 +1,9 @@
 ---
 title: GitLab
 tags:
-  - development
+  - git
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:03:32
+modified: 2026-12-26, 21:51:00
 ---
 
 # GitLab

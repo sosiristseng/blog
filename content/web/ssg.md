@@ -2,8 +2,9 @@
 title: Static site generators
 tags:
   - bookmarks
+  - web
 created: 2026-12-26, 15:43:34
-modified: 2026-12-26, 15:56:48
+modified: 2026-12-26, 22:10:45
 ---
 
 # Static site generators
@@ -47,7 +48,6 @@ modified: 2026-12-26, 15:56:48
 ## JS/TS-based
 
 - [11ty](https://www.11ty.dev/) : a simple SSG written in JavaScript.
-- [Publii](https://github.com/GetPublii/Publii) : A content management system (CMS) for creating static websites fast and hassle-free, even for beginners.
 
 ### Docsify
 
@@ -70,3 +70,7 @@ A list of **[Hexo themes](https://hexo.io/themes/)**
 ## Hugo
 
 See [Hugo](hugo.md)
+
+## See also
+
+- [[cms|Content Management System]]

@@ -4,7 +4,7 @@ date: 2025-01-10
 tags:
   - cli
 created: 2026-12-26, 16:19:51
-modified: 2026-12-26, 16:45:09
+modified: 2026-12-26, 22:06:44
 ---
 
 # usermod

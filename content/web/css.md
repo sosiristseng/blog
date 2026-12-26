@@ -2,8 +2,9 @@
 title: CSS
 tags:
   - bookmarks
+  - web
 created: 2026-12-26, 16:16:48
-modified: 2026-12-26, 16:16:53
+modified: 2026-12-26, 22:10:20
 ---
 
 # CSS

@@ -1,10 +1,10 @@
 ---
 title: Docker
 tags:
-  - development
+  - dev
   - gpu
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 20:36:48
+modified: 2026-12-26, 22:03:22
 ---
 
 # Docker
@@ -25,7 +25,7 @@ sudo apt update && sudo apt install -y docker-ce docker-ce-cli containerd.io doc
 
 ## NVIDIA GPU support
 
-1. Setup nvidia driver. See [cuda](cuda.md).
+1. Setup nvidia driver and [[cuda]].
 2. Install [the NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#installation)
 
 ```sh
@@ -68,22 +68,30 @@ Log out and log back in apply the change.
 The `/etc/docker/daemon.json` files holds docker settings.
 
 - `data-root`: You can put the Docker data directory to another partition. (using `/home/docker` in this example)
-- `storage-driver`: Set up [BTRFS storage driver](https://docs.docker.com/engine/storage/drivers/btrfs-driver/) if the Docker data directory is in a BTRFS partition.
-- `registry-mirrors`: Set up [Google's pull-through cache](https://cloud.google.com/artifact-registry/docs/pull-cached-dockerhub-images) to work around the DockerHub's [pull rate limit](https://www.docker.com/blog/scaling-docker-to-serve-millions-more-developers-network-egress/).
+- `registry-mirrors`: Set up [Google's pull-through cache](https://cloud.google.com/artifact-registry/docs/pull-cached-dockerhub-images) to work around the DockerHub's [rate limit](https://www.docker.com/blog/scaling-docker-to-serve-millions-more-developers-network-egress/).
 
 Edit `/etc/docker/daemon.json` for the following options
+
+```bash
+sudo nano /etc/docker/daemon.json
+```
 
 ```json {filename="/etc/docker/daemon.json"}
 {
   "data-root": "/home/docker",
-  "registry-mirrors": ["https://mirror.gcr.io"],
-  "storage-driver": "btrfs"
+  "registry-mirrors": ["https://mirror.gcr.io"]
 }
 ```
 
+Add `"storage-driver": "btrfs"` to setup [BTRFS storage driver](https://docs.docker.com/engine/storage/drivers/btrfs-driver/) if your target filesystem applies.
+
 Edit `/etc/containerd/config.toml` for the following options
 
-```toml {filename="/etc/containerd/config.toml"}
+```bash
+sudo nano /etc/containerd/config.toml
+```
+
+```toml
 version = 2
 root = "/home/containerd"
 disabled_plugins = ["io.containerd.grpc.v1.cri"]

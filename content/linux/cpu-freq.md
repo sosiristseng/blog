@@ -1,13 +1,13 @@
 ---
-title: CPU frequency in Linux
+title: CPU frequency
 date: 2024-03-24
 tags:
   - cpu
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 17:07:34
+modified: 2026-12-26, 21:59:29
 ---
 
-# CPU frequency in Linux
+# CPU frequency
 
 ## See current CPU frequency
 

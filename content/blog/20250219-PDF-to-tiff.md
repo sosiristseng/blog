@@ -2,12 +2,10 @@
 title: Convert PDF to TIFF
 date: 2025-02-19
 tags:
-  - document-processing
-  - linux
+  - doc
   - research
-  - windows
 created: 2026-12-26, 15:16:31
-modified: 2026-12-26, 21:01:10
+modified: 2026-12-26, 21:51:45
 ---
 
 # Convert PDF to TIFF

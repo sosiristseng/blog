@@ -1,7 +1,7 @@
 ---
 title: micromamba
 tags:
-  - python
+  - dev/python
 created: 2026-12-26, 15:56:46
 modified: 2026-12-26, 15:56:54
 ---

@@ -2,11 +2,10 @@
 title: Convert GitHub issues to a markdown file
 date: 2024-04-19
 tags:
-  - development
-  - github
+  - git/github
   - markdown
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:01:36
+modified: 2026-12-26, 21:52:16
 ---
 
 # Convert GitHub issues to a markdown file

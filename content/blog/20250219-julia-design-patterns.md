@@ -2,9 +2,9 @@
 title: Julia design patterns
 date: 2025-02-19
 tags:
-  - julia
+  - dev/julia
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:01:48
+modified: 2026-12-26, 21:52:00
 ---
 
 # Julia design patterns

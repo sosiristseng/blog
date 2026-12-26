@@ -1,10 +1,9 @@
 ---
 title: Julia setup
 tags:
-  - development
-  - julia
+  - dev/julia
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:03:53
+modified: 2026-12-26, 21:57:42
 ---
 
 # Julia setup

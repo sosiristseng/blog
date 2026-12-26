@@ -2,12 +2,12 @@
 title: Publish Julian Jupyter notebooks
 date: 2025-02-19
 tags:
+  - dev/julia
+  - dev/jupyter-notebook
   - docker
-  - github
-  - julia
-  - jupyter-notebook
+  - git/github
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:01:53
+modified: 2026-12-26, 21:51:59
 ---
 
 # Publish Julian Jupyter notebooks

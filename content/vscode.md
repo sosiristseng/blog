@@ -1,11 +1,11 @@
 ---
 title: VS Code
 tags:
-  - development
+  - dev
   - linux
   - windows
 created: 2026-12-26, 15:09:15
-modified: 2026-12-26, 15:09:35
+modified: 2026-12-26, 22:03:42
 ---
 
 # VS Code

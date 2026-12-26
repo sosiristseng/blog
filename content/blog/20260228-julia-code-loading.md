@@ -2,9 +2,9 @@
 title: Julia code loading
 date: 2026-02-28
 tags:
-  - julia
+  - dev/julia
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:02:02
+modified: 2026-12-26, 21:51:27
 ---
 
 # Julia code loading
