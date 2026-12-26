@@ -14,7 +14,9 @@ on:
   workflow_dispatch:
 
 jobs:
-  build:
+  build-and-deploy:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -23,21 +25,11 @@ jobs:
           fetch-depth: 0 # Fetch all history, so page dates come from commits
       - name: Build website
         uses: quartz-community/action@v1
-
-  # Deployment job
-  deploy:
-    needs: build
-    if: ${{ github.ref == 'refs/heads/main'}}
-    # Grant GITHUB_TOKEN the permissions required to make a Pages deployment
-    permissions:
-      pages: write # to deploy to Pages
-      id-token: write # to verify the deployment originates from an appropriate source
-      actions: read # to download an artifact uploaded by `actions/upload-pages-artifact`
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-slim
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
+        with:
+          upload-pages-artifact: false
+          output: public/
+      - name: Deploy 🚀
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: public/ # The folder the action should deploy.
+          single-commit: true
