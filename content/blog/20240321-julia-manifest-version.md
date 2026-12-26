@@ -4,12 +4,13 @@ date: 2024-03-21
 tags:
   - julia
   - python
-  - toml
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:01:16
+modified: 2026-12-26, 21:39:55
 ---
 
 # Parse Julia manifest version
+
+Julia's `Manifest.toml` is a TOML file contains `julia_version=1.x`.
 
 ## Python
 

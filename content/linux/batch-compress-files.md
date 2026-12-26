@@ -4,7 +4,7 @@ date: 2025-11-10
 tags:
   - cli
 created: 2026-12-26, 16:19:50
-modified: 2026-12-26, 17:08:42
+modified: 2026-12-26, 21:38:44
 ---
 
 # Batch compress files

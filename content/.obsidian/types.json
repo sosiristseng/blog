@@ -3,10 +3,7 @@
     "aliases": "aliases",
     "cssclasses": "multitext",
     "tags": "tags",
-    "sciwheel": "text",
     "created": "datetime",
-    "year": "text",
-    "Modified": "datetime",
-    "components": "multitext"
+    "Modified": "datetime"
   }
 }
