@@ -2,7 +2,7 @@
 title: Ubuntu postinstall
 tags: []
 created: 2026-12-26, 16:19:51
-modified: 2026-12-26, 22:05:15
+modified: 2026-12-26, 22:12:35
 ---
 
 # Ubuntu postinstall
@@ -123,7 +123,7 @@ sudo apt install -y kio-extras gnome-keyring ppa-purge kubuntu-restricted-extras
 
 Set up input methods
 
-  - [[fcitx]]
+  - [[fcitx5]]
   - [[ibus]]
 
 ### Themes

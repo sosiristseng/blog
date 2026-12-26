@@ -4,7 +4,7 @@ tags:
   - bookmarks
   - dev/julia
 created: 2026-12-26, 20:01:16
-modified: 2026-12-26, 21:57:38
+modified: 2026-12-26, 22:12:29
 ---
 
 # Julia
@@ -21,7 +21,6 @@ Topics of the [Julia](https://docs.julialang.org/) programming language.
 
 ---
 
-- [Julia topics in this site](/tags/julia)
 - How to [[julia-setup|setup Julia]]
 - My [[julia-stack|Julia stack]]
 - Use [[julia-gha|Julia in GitHub actions]]
