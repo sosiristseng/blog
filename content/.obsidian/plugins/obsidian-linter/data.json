@@ -44,9 +44,9 @@
     "yaml-timestamp": {
       "enabled": true,
       "date-created": true,
-      "date-created-key": "Created",
+      "date-created-key": "created",
       "date-modified": true,
-      "date-modified-key": "Modified",
+      "date-modified-key": "modified",
       "format": "YYYY-MM-DD, HH:mm:ss",
       "date-created-source-of-truth": "file system",
       "date-modified-source-of-truth": "file system",

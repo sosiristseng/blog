@@ -1,7 +1,7 @@
 ---
 title: Python
-Created: 2026-12-26, 15:45:54
-Modified: 2026-12-26, 15:46:54
+created: 2026-12-26, 15:45:54
+modified: 2026-12-26, 15:46:54
 tags:
   - bookmarks
   - development

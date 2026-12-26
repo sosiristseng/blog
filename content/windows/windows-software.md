@@ -1,7 +1,7 @@
 ---
 title: Windows software
-Created: 2026-12-26, 16:40:36
-Modified: 2026-12-26, 16:41:34
+created: 2026-12-26, 16:40:36
+modified: 2026-12-26, 16:41:34
 tags:
   - bookmarks
 ---

@@ -4,8 +4,8 @@ tags:
   - development
   - linux
   - windows
-Created: 2026-12-26, 15:09:15
-Modified: 2026-12-26, 15:09:35
+created: 2026-12-26, 15:09:15
+modified: 2026-12-26, 15:09:35
 ---
 
 # VS Code

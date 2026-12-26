@@ -1,7 +1,7 @@
 ---
 title: Python package managers
-Created: 2026-12-26, 15:46:28
-Modified: 2026-12-26, 15:57:27
+created: 2026-12-26, 15:46:28
+modified: 2026-12-26, 15:57:27
 tags:
   - bookmarks
   - development

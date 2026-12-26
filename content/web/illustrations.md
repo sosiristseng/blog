@@ -2,8 +2,8 @@
 title: illustrations
 tags:
   - bookmarks
-Created: 2026-12-26, 15:58:58
-Modified: 2026-12-26, 15:59:05
+created: 2026-12-26, 15:58:58
+modified: 2026-12-26, 15:59:05
 ---
 
 # illustrations

@@ -4,8 +4,8 @@ tags:
   - document-processing
   - research
   - windows
-Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:30:34
+created: 2026-12-26, 20:01:16
+modified: 2026-12-26, 21:01:59
 ---
 
 # Convert powerpoint slides to TIFF images

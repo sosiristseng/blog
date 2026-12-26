@@ -2,8 +2,8 @@
 title: SSH
 tags:
   - cli
-Created: 2026-12-26, 16:19:51
-Modified: 2026-12-26, 16:50:43
+created: 2026-12-26, 16:19:51
+modified: 2026-12-26, 16:50:43
 ---
 
 # SSH

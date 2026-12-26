@@ -2,8 +2,8 @@
 title: Static site generators
 tags:
   - bookmarks
-Created: 2026-12-26, 15:43:34
-Modified: 2026-12-26, 15:56:48
+created: 2026-12-26, 15:43:34
+modified: 2026-12-26, 15:56:48
 ---
 
 # Static site generators

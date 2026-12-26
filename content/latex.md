@@ -3,8 +3,8 @@ title: LaTeX
 tags:
   - bookmarks
   - document
-Created: 2026-12-26, 15:57:51
-Modified: 2026-12-26, 15:57:59
+created: 2026-12-26, 15:57:51
+modified: 2026-12-26, 15:57:59
 ---
 
 # LaTeX

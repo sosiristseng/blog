@@ -3,8 +3,8 @@ title: Disk management
 tags:
   - cli
   - disk
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:07:10
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:07:10
 ---
 
 # Disk management

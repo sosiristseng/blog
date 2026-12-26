@@ -1,8 +1,8 @@
 ---
 tags: []
-Created: 2026-12-19, 16:00:55
-Modified: 2026-12-26, 14:55:32
 title: Applied electricity
+created: 2026-12-20, 21:27:12
+modified: 2026-12-26, 21:02:46
 ---
 
 # Applied electricity

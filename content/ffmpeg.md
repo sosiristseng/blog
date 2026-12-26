@@ -3,8 +3,8 @@ title: FFMPEG
 tags:
   - cli
   - multimedia
-Created: 2026-12-26, 16:12:05
-Modified: 2026-12-26, 16:12:36
+created: 2026-12-26, 16:12:05
+modified: 2026-12-26, 16:12:36
 ---
 
 # FFMPEG

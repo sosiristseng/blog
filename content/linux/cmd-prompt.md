@@ -3,8 +3,8 @@ title: Command prompts
 tags:
   - cli
   - windows
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:08:21
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:08:21
 ---
 
 # Command prompts

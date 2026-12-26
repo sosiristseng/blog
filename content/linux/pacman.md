@@ -2,8 +2,8 @@
 title: pacman
 tags:
   - cli
-Created: 2026-12-26, 16:19:51
-Modified: 2026-12-26, 17:00:27
+created: 2026-12-26, 16:19:51
+modified: 2026-12-26, 17:00:27
 ---
 
 # pacman

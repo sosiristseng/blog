@@ -6,8 +6,8 @@ tags:
   - linux
   - research
   - windows
-Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:29:50
+created: 2026-12-26, 15:16:31
+modified: 2026-12-26, 21:01:10
 ---
 
 # Convert PDF to TIFF

@@ -1,8 +1,8 @@
 ---
 title: System monitors
 tags: []
-Created: 2026-12-26, 16:19:51
-Modified: 2026-12-26, 16:49:16
+created: 2026-12-26, 16:19:51
+modified: 2026-12-26, 16:49:16
 ---
 
 # System monitors

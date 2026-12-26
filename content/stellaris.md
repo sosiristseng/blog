@@ -3,8 +3,8 @@ title: Stellaris console commands
 date: 2024-04-02
 tags:
   - games
-Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:39:47
+created: 2026-12-26, 15:16:31
+modified: 2026-12-26, 15:39:47
 ---
 
 # Stellaris console commands

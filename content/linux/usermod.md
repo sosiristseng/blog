@@ -3,8 +3,8 @@ title: usermod
 date: 2025-01-10
 tags:
   - cli
-Created: 2026-12-26, 16:19:51
-Modified: 2026-12-26, 16:45:09
+created: 2026-12-26, 16:19:51
+modified: 2026-12-26, 16:45:09
 ---
 
 # usermod

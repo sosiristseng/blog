@@ -3,8 +3,8 @@ title: Artifacts
 tags:
   - bookmarks
   - development
-Created: 2026-12-26, 16:02:48
-Modified: 2026-12-26, 20:32:01
+created: 2026-12-26, 20:01:16
+modified: 2026-12-26, 21:03:28
 ---
 
 # Artifacts

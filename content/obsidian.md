@@ -1,7 +1,7 @@
 ---
 title: Obsidian
-Created: 2026-12-26, 14:59:51
-Modified: 2026-12-26, 15:03:23
+created: 2026-12-26, 14:59:51
+modified: 2026-12-26, 15:03:23
 tags:
   - document-processing
   - markdown

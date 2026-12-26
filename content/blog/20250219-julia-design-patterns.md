@@ -3,8 +3,8 @@ title: Julia design patterns
 date: 2025-02-19
 tags:
   - julia
-Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:26:22
+created: 2026-12-26, 20:01:16
+modified: 2026-12-26, 21:01:48
 ---
 
 # Julia design patterns

@@ -1,6 +1,6 @@
 ---
-Created: 2026-12-19, 15:27:23
-Modified: 2026-12-26, 16:18:53
+created: 2026-12-19, 15:27:23
+modified: 2026-12-26, 16:18:53
 title: My Digital Garden
 ---
 

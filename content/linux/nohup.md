@@ -3,8 +3,8 @@ title: nohup
 tags:
   - cli
   - linux
-Created: 2026-12-26, 16:19:51
-Modified: 2026-12-26, 17:01:07
+created: 2026-12-26, 16:19:51
+modified: 2026-12-26, 17:01:07
 ---
 
 # nohup

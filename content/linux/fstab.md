@@ -4,8 +4,8 @@ date: 2024-04-23
 tags:
   - cli
   - disk
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:04:18
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:04:18
 ---
 
 # fstab

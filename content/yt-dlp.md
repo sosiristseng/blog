@@ -3,8 +3,8 @@ title: YT-dlp
 tags:
   - cli
   - multimedia
-Created: 2026-12-26, 15:03:57
-Modified: 2026-12-26, 15:04:27
+created: 2026-12-26, 15:03:57
+modified: 2026-12-26, 15:04:27
 ---
 
 # YT-dlp

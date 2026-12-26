@@ -2,8 +2,8 @@
 title: Handbrake
 tags:
   - multimedia
-Created: 2026-12-26, 15:59:43
-Modified: 2026-12-26, 15:59:51
+created: 2026-12-26, 15:59:43
+modified: 2026-12-26, 15:59:51
 ---
 
 # Handbrake

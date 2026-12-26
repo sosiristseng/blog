@@ -2,8 +2,8 @@
 title: fcitx5
 tags:
   - input-method
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:04:39
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:04:39
 ---
 
 # fcitx5

@@ -1,8 +1,8 @@
 ---
 tags: []
-Created: 2026-12-19, 16:00:55
-Modified: 2026-12-26, 14:55:34
 title: Computational Cognitive Neuroscience
+created: 2026-12-20, 21:27:12
+modified: 2026-12-26, 21:02:51
 ---
 
 # Computational Cognitive Neuroscience

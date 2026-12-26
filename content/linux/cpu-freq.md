@@ -3,8 +3,8 @@ title: CPU frequency in Linux
 date: 2024-03-24
 tags:
   - cpu
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:07:34
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:07:34
 ---
 
 # CPU frequency in Linux

@@ -3,8 +3,8 @@ title: fail2ban
 tags:
   - cli
   - web
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:04:48
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:04:48
 ---
 
 # fail2ban

@@ -2,8 +2,8 @@
 title: Typst
 tags:
   - document-processing
-Created: 2026-12-26, 15:42:36
-Modified: 2026-12-26, 15:43:22
+created: 2026-12-26, 15:42:36
+modified: 2026-12-26, 15:43:22
 ---
 
 # Typst

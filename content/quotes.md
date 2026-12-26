@@ -2,8 +2,8 @@
 title: Quotes
 date: 2026-11-27
 tags: []
-Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:31:41
+created: 2026-12-26, 15:16:31
+modified: 2026-12-26, 15:31:41
 ---
 
 # Quotes

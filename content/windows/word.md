@@ -3,8 +3,8 @@ title: Microsoft Word
 tags:
   - document-processing
   - research
-Created: 2026-12-26, 15:07:20
-Modified: 2026-12-26, 16:23:44
+created: 2026-12-26, 15:07:20
+modified: 2026-12-26, 16:23:44
 ---
 
 # Microsoft Word

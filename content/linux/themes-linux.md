@@ -1,8 +1,8 @@
 ---
 title: Linux themes
 tags: []
-Created: 2026-12-26, 16:19:51
-Modified: 2026-12-26, 16:38:30
+created: 2026-12-26, 16:19:51
+modified: 2026-12-26, 16:38:30
 ---
 
 # Linux themes

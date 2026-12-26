@@ -2,8 +2,8 @@
 title: CUDA
 tags:
   - gpu
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 20:33:03
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 20:33:03
 ---
 
 # CUDA

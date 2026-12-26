@@ -1,7 +1,7 @@
 ---
 title: Python in GitHub actions
-Created: 2026-12-26, 15:52:15
-Modified: 2026-12-26, 15:53:07
+created: 2026-12-26, 15:52:15
+modified: 2026-12-26, 15:53:07
 tags:
   - bookmarks
   - development
@@ -21,10 +21,10 @@ The https://github.com/actions/setup-python actions installs `python` with a spe
 
 ```yaml
 name: UV example
-  
+
 env:
   UV_SYSTEM_PYTHON: 1
-  
+
 jobs:
   python:
     runs-on: ubuntu-latest
@@ -54,7 +54,7 @@ The https://github.com/mamba-org/setup-micromamba action installs the [micromamb
     init-shell: bash
     cache-environment: true
     post-cleanup: 'all'
-  
+
 - name: Run custom command in micromamba environment
   shell: micromamba-shell {0}
   run: python --version

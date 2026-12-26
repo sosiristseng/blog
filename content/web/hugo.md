@@ -1,8 +1,8 @@
 ---
 title: Hugo
 tags: []
-Created: 2026-12-26, 15:59:30
-Modified: 2026-12-26, 15:59:39
+created: 2026-12-26, 15:59:30
+modified: 2026-12-26, 15:59:39
 ---
 
 # Hugo

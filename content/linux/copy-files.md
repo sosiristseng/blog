@@ -5,8 +5,8 @@ tags:
   - linux
   - ssh
   - windows
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:07:49
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:07:49
 ---
 
 # Copy files

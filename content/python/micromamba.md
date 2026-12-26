@@ -2,8 +2,8 @@
 title: micromamba
 tags:
   - python
-Created: 2026-12-26, 15:56:46
-Modified: 2026-12-26, 15:56:54
+created: 2026-12-26, 15:56:46
+modified: 2026-12-26, 15:56:54
 ---
 
 # micromamba

@@ -5,8 +5,8 @@ tags:
   - git
   - jupyter-notebook
   - python
-Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:39:58
+created: 2026-12-26, 20:01:16
+modified: 2026-12-26, 21:01:24
 ---
 
 # Strip Jupyter Notebook Output

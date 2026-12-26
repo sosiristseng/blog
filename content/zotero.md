@@ -1,7 +1,7 @@
 ---
 title: Zotero
-Created: 2026-12-26, 14:55:00
-Modified: 2026-12-26, 15:00:42
+created: 2026-12-26, 14:55:00
+modified: 2026-12-26, 15:00:42
 tags:
   - document-processing
   - research

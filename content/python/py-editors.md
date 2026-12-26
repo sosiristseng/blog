@@ -1,7 +1,7 @@
 ---
 title: Python editors
-Created: 2026-12-26, 15:47:32
-Modified: 2026-12-26, 15:53:22
+created: 2026-12-26, 15:47:32
+modified: 2026-12-26, 15:53:22
 tags:
   - bookmarks
   - development

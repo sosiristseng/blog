@@ -2,8 +2,8 @@
 title: Inference engines
 tags:
   - bookmarks
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:15:58
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:15:58
 ---
 
 # Inference engines

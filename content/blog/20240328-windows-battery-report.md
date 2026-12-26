@@ -3,8 +3,8 @@ title: Check battery status in Windows
 date: 2024-03-28
 tags:
   - windows
-Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:18:11
+created: 2026-12-26, 20:01:16
+modified: 2026-12-26, 21:01:30
 ---
 
 # Check battery status in Windows

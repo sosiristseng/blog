@@ -2,8 +2,8 @@
 title: APT
 tags:
   - cli
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:08:37
+created: 2026-12-26, 20:01:16
+modified: 2026-12-26, 21:03:59
 ---
 
 # APT

@@ -1,7 +1,7 @@
 ---
 title: Environment variables
-Created: 2026-12-26, 17:05:04
-Modified: 2026-12-26, 17:05:29
+created: 2026-12-26, 17:05:04
+modified: 2026-12-26, 17:05:29
 ---
 
 # Environment variables

@@ -2,8 +2,8 @@
 title: ibus
 tags:
   - input-method
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:03:52
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:03:52
 ---
 
 # ibus

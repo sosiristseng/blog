@@ -3,8 +3,8 @@ title: Package management in Julia
 date: 2026-02-28
 tags:
   - julia
-Created: 2026-12-26, 15:16:31
-Modified: 2026-12-26, 15:28:58
+created: 2026-12-26, 20:01:16
+modified: 2026-12-26, 21:02:06
 ---
 
 # Package management in Julia

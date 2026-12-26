@@ -3,8 +3,8 @@ title: Kill zombie processes
 date: 2024-04-21
 tags:
   - cli
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:03:41
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 17:03:41
 ---
 
 # Kill zombie processes

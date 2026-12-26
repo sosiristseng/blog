@@ -1,9 +1,9 @@
 ---
 tags:
   - research
-Created: 2026-12-19, 16:03:21
-Modified: 2026-12-26, 14:55:37
 title: Journal format
+created: 2026-12-20, 21:27:12
+modified: 2026-12-26, 21:03:02
 ---
 
 # Journal format

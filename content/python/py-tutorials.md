@@ -1,7 +1,7 @@
 ---
 title: Python Tutorials
-Created: 2026-12-26, 15:48:45
-Modified: 2026-12-26, 15:53:29
+created: 2026-12-26, 15:48:45
+modified: 2026-12-26, 15:53:29
 tags:
   - bookmarks
   - development

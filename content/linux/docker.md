@@ -3,8 +3,8 @@ title: Docker
 tags:
   - development
   - gpu
-Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 20:36:48
+created: 2026-12-26, 16:19:50
+modified: 2026-12-26, 20:36:48
 ---
 
 # Docker
