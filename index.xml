@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>My notes</title>
+      <link>https://sosiristseng.github.io</link>
+      <description>Last 10 notes on My notes</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>Cloudflare</title>
+    <link>https://sosiristseng.github.io/web/cloudflare</link>
+    <guid>https://sosiristseng.github.io/web/cloudflare</guid>
+    <description><![CDATA[ Cloudflare Using clouldflare to manage web services. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:14:58 GMT</pubDate>
+  </item><item>
+    <title>Ubuntu postinstall</title>
+    <link>https://sosiristseng.github.io/linux/ubuntu-postinstall</link>
+    <guid>https://sosiristseng.github.io/linux/ubuntu-postinstall</guid>
+    <description><![CDATA[ Ubuntu postinstall Things to do after installing Ubuntu. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:12:35 GMT</pubDate>
+  </item><item>
+    <title>Julia</title>
+    <link>https://sosiristseng.github.io/julia/</link>
+    <guid>https://sosiristseng.github.io/julia/</guid>
+    <description><![CDATA[ Julia Topics of the Julia programming language. Gens Julia, my Julia resource list adapted from Julia.jl. See also my Julia stack. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:12:29 GMT</pubDate>
+  </item><item>
+    <title>Web hosting</title>
+    <link>https://sosiristseng.github.io/web/web-hosting</link>
+    <guid>https://sosiristseng.github.io/web/web-hosting</guid>
+    <description><![CDATA[ Web hosting Cloudflare pages GitHub pages GitLab pages Netlify . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:12:09 GMT</pubDate>
+  </item><item>
+    <title>Static site generators</title>
+    <link>https://sosiristseng.github.io/web/ssg</link>
+    <guid>https://sosiristseng.github.io/web/ssg</guid>
+    <description><![CDATA[ Static site generators Awesome static site generators Pandoc-based Quarto: an open-source scientific and technical publishing system built on Pandoc. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:10:45 GMT</pubDate>
+  </item><item>
+    <title>Photographs</title>
+    <link>https://sosiristseng.github.io/web/photographs</link>
+    <guid>https://sosiristseng.github.io/web/photographs</guid>
+    <description><![CDATA[ Photographs Big Foto Can we image search engine. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:10:42 GMT</pubDate>
+  </item><item>
+    <title>Web</title>
+    <link>https://sosiristseng.github.io/web/</link>
+    <guid>https://sosiristseng.github.io/web/</guid>
+    <description><![CDATA[ Web. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:10:38 GMT</pubDate>
+  </item><item>
+    <title>Icons</title>
+    <link>https://sosiristseng.github.io/web/icons</link>
+    <guid>https://sosiristseng.github.io/web/icons</guid>
+    <description><![CDATA[ Icons Freebie supply Handcrafted icons Icofont Iconify IconPark by ByteDance Icons8 Material Design Icons Octicons by GitHub PNG repo and the sister project SVG repo Simple icons Tabler Icons Vivid.js SuperTinyIcons : miniscule SVG versions of your favorite website and app logos . ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:10:29 GMT</pubDate>
+  </item><item>
+    <title>illustrations</title>
+    <link>https://sosiristseng.github.io/web/illustrations</link>
+    <guid>https://sosiristseng.github.io/web/illustrations</guid>
+    <description><![CDATA[ illustrations Absurd illustrations: Free surreal illustrations. DrawKit: Beautiful, free illustrations. Updated weekly. ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:10:26 GMT</pubDate>
+  </item><item>
+    <title>Brave</title>
+    <link>https://sosiristseng.github.io/web/brave</link>
+    <guid>https://sosiristseng.github.io/web/brave</guid>
+    <description><![CDATA[ Brave Install Windows winget install --id Brave.Brave -e Linux Install Brave origin curl -fsS dl.brave.com/install.sh | FLAVOR=origin sh Move Brave’s user and cache folder Windows Close the brave browser Move this folder to a new location: %LOCALAPPDATA%\BraveSoftware\Brave-Browser\User Data Run cmd... ]]></description>
+    <pubDate>Sat, 26 Dec 2026 22:10:24 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
