@@ -20,6 +20,7 @@ configuration:
     - private
     - _templates
     - .obsidian
+    - public
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
