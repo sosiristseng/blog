@@ -1,7 +1,7 @@
 ---
 title: Git usage
 Created: 2026-12-26, 17:32:24
-Modified: 2026-12-26, 17:33:43
+Modified: 2026-12-26, 20:30:49
 tags:
   - development
 ---
@@ -153,7 +153,7 @@ From a [stackOverflow post](https://stackoverflow.com/questions/5828324/update-g
 git submodule update --remote --merge
 ```
 
-For automated updates by bots, see [automatic dependency update](../../../blog/github/gha-auto-deps-update.md).
+For automated updates by bots, see [automatic dependency update].
 
 ### Remove a submodule
 

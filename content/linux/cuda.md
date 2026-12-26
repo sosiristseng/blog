@@ -3,7 +3,7 @@ title: CUDA
 tags:
   - gpu
 Created: 2026-12-26, 16:19:50
-Modified: 2026-12-26, 17:07:23
+Modified: 2026-12-26, 20:33:03
 ---
 
 # CUDA
@@ -47,7 +47,7 @@ export PATH=/usr/local/cuda/bin:$PATH
 export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH
 ```
 
-See [docker](docker.md) for how to setup docker containers running CUDA.
+See [[docker#NVIDIA GPU support]] for how to setup docker containers with CUDA support.
 
 ## Tweaks
 

@@ -4,7 +4,7 @@ tags:
   - bookmarks
   - development
 Created: 2026-12-26, 16:02:48
-Modified: 2026-12-26, 16:02:57
+Modified: 2026-12-26, 20:32:01
 ---
 
 # Artifacts
@@ -416,5 +416,5 @@ In the repository settings => Pages => Build and deployment => Select `Deploy fr
 
 # See also
 
-- [Status check for a multi-stage workflow](../blog/gha-status-check-job.md)
-- [Docker in GitHub actions](./os/docker.md#docker-in-github-actions)
+- [[20240425-gha-status-check-job|Status check for a multi-stage workflow]]
+- [[docker|Docker in GitHub actions]]

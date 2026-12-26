@@ -3,7 +3,7 @@ title: Git setup
 tags:
   - development
 Created: 2026-12-26, 16:01:55
-Modified: 2026-12-26, 17:35:17
+Modified: 2026-12-26, 20:28:04
 ---
 
 # Git setup

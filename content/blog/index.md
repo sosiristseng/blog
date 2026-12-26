@@ -6,4 +6,4 @@ Modified: 2026-12-26, 15:17:13
 
 # Blog
 
-Scattered tips and tricks
+Scattered tips and tricks.
