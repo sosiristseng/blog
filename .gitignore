@@ -1,8 +1,8 @@
 .DS_Store
-node_modules
-public
 .quartz-cache/
 .quartz-preview/
-private/
 .vscode/
-content/.obsidian/workspace.json
+node_modules/
+private/
+public/
+workspace.json
